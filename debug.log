@@ -1,0 +1,693 @@
+[2025-10-15T02:54:55.038Z] === API CALL START ===
+[2025-10-15T02:54:55.050Z] Action: logOutreach
+[2025-10-15T02:54:55.051Z] Data: {"channel":"Cold Email","companyName":"Debug Test","notes":"Testing with file logging"}
+[2025-10-15T02:54:55.051Z] FormData: action=logOutreach&channel=Cold+Email&companyName=Debug+Test&notes=Testing+with+file+logging
+[2025-10-15T02:54:55.052Z] API_URL: https://script.google.com/macros/s/AKfycbygKZbYbWzXt66xf-h8dDv1-EYq35kphbgN3f1ZRzymmSWd3MgHIn0e6FTM3Glw_WeIuw/exec
+[2025-10-15T02:54:57.460Z] Response status: 200
+[2025-10-15T02:54:57.460Z] Response ok: true
+[2025-10-15T02:54:57.527Z] Response text length: 0
+[2025-10-15T02:54:57.527Z] Response text: 
+[2025-10-15T02:54:57.527Z] ERROR: Empty response from API
+[2025-10-15T02:54:57.530Z] ERROR in callAPI: Empty response from API
+[2025-10-15T02:54:57.530Z] ERROR stack: Error: Empty response from API
+    at callAPI (file:///C:/Users/Node1/revenue-engine-mcp/index.js:76:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async file:///C:/Users/Node1/revenue-engine-mcp/index.js:366:18
+[2025-10-15T03:04:45.572Z] === API CALL START ===
+[2025-10-15T03:04:45.574Z] Action: logOutreach
+[2025-10-15T03:04:45.575Z] Data: {"channel":"Cold Email","companyName":"Final Test","notes":"Testing v8 deployment"}
+[2025-10-15T03:04:45.576Z] FormData: action=logOutreach&channel=Cold+Email&companyName=Final+Test&notes=Testing+v8+deployment
+[2025-10-15T03:04:45.576Z] API_URL: https://script.google.com/macros/s/AKfycbygKZbYbWzXt66xf-h8dDv1-EYq35kphbgN3f1ZRzymmSWd3MgHIn0e6FTM3Glw_WeIuw/exec
+[2025-10-15T03:04:53.290Z] Response status: 200
+[2025-10-15T03:04:53.291Z] Response ok: true
+[2025-10-15T03:04:53.354Z] Response text length: 0
+[2025-10-15T03:04:53.354Z] Response text: 
+[2025-10-15T03:04:53.354Z] ERROR: Empty response from API
+[2025-10-15T03:04:53.355Z] ERROR in callAPI: Empty response from API
+[2025-10-15T03:04:53.355Z] ERROR stack: Error: Empty response from API
+    at callAPI (file:///C:/Users/Node1/revenue-engine-mcp/index.js:76:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async file:///C:/Users/Node1/revenue-engine-mcp/index.js:366:18
+[2025-10-15T03:24:40.598Z] === API CALL START ===
+[2025-10-15T03:24:40.599Z] Action: addLead
+[2025-10-15T03:24:40.599Z] Data: {"companyName":"BatchTest Solutions","contactName":"Jane Tester","contactEmail":"jane@batchtest.io","contactPhone":"555-0123","estimatedValue":2500}
+[2025-10-15T03:24:40.600Z] FormData: action=addLead&companyName=BatchTest+Solutions&contactName=Jane+Tester&contactEmail=jane%40batchtest.io&contactPhone=555-0123&estimatedValue=2500
+[2025-10-15T03:24:40.600Z] API_URL: https://script.google.com/macros/s/AKfycbygKZbYbWzXt66xf-h8dDv1-EYq35kphbgN3f1ZRzymmSWd3MgHIn0e6FTM3Glw_WeIuw/exec
+[2025-10-15T03:24:42.992Z] Response status: 200
+[2025-10-15T03:24:42.993Z] Response ok: true
+[2025-10-15T03:24:43.058Z] Response text length: 63
+[2025-10-15T03:24:43.058Z] Response text: {"success":true,"leadId":6,"message":"Lead added successfully"}
+[2025-10-15T03:24:43.059Z] Parsed successfully: {"success":true,"leadId":6,"message":"Lead added successfully"}
+[2025-10-15T03:24:43.059Z] === API CALL END ===
+[2025-10-15T03:24:49.700Z] === API CALL START ===
+[2025-10-15T03:24:49.700Z] Action: getPipeline
+[2025-10-15T03:24:49.700Z] Data: {}
+[2025-10-15T03:24:49.700Z] FormData: action=getPipeline
+[2025-10-15T03:24:49.701Z] API_URL: https://script.google.com/macros/s/AKfycbygKZbYbWzXt66xf-h8dDv1-EYq35kphbgN3f1ZRzymmSWd3MgHIn0e6FTM3Glw_WeIuw/exec
+[2025-10-15T03:24:52.788Z] Response status: 200
+[2025-10-15T03:24:52.788Z] Response ok: true
+[2025-10-15T03:24:52.858Z] Response text length: 1747
+[2025-10-15T03:24:52.858Z] Response text: {"leads":[{"lead_id":"","date_added":"2025-10-14T10:15:53.593Z","company_name":"Test Corp","contact_name":"Test Person","contact_email":"test@example.com","contact_phone":"","industry":"","source":"Other","status":"New","estimated_value":1500,"services_interested_in":"Website Development","notes":"Manual Test","next_action":"","next_action_date":""},{"lead_id":"","date_added":"2025-10-14T17:57:21.754Z","company_name":"Test Corp","contact_name":"John Test","contact_email":"test@example.com","contact_phone":"","industry":"","source":"Other","status":"Contacted","estimated_value":1500,"services_interested_in":"","notes":"Test update successful","next_action":"","next_action_date":""},{"lead_id":"","date_added":"2025-10-14T18:05:55.957Z","company_name":"System Test Inc","contact_name":"Test Person","contact_email":"operator@promptish.com","contact_phone":"","industry":"","source":"Other","status":"New","estimated_value":0,"services_interested_in":"","notes":"Updated email to correct .io domain for testing","next_action":"","next_action_date":""},{"lead_id":"","date_added":"2025-10-14T18:10:26.067Z","company_name":"System Test Inc","contact_name":"Test Person","contact_email":"operator@promptish.io","contact_phone":"","industry":"","source":"Other","status":"New","estimated_value":0,"services_interested_in":"","notes":"Fresh test lead with correct .io email","next_action":"","next_action_date":""},{"lead_id":6,"date_added":"2025-10-15T03:24:42.922Z","company_name":"BatchTest Solutions","contact_name":"Jane Tester","contact_email":"jane@batchtest.io","contact_phone":"555-0123","industry":"","source":"Other","status":"New","estimated_value":2500,"services_interested_in":"","notes":"","next_action":"","next_action_date":""}]}
+[2025-10-15T03:24:52.859Z] Parsed successfully: {"leads":[{"lead_id":"","date_added":"2025-10-14T10:15:53.593Z","company_name":"Test Corp","contact_name":"Test Person","contact_email":"test@example.com","contact_phone":"","industry":"","source":"Other","status":"New","estimated_value":1500,"services_interested_in":"Website Development","notes":"Manual Test","next_action":"","next_action_date":""},{"lead_id":"","date_added":"2025-10-14T17:57:21.754Z","company_name":"Test Corp","contact_name":"John Test","contact_email":"test@example.com","contact_phone":"","industry":"","source":"Other","status":"Contacted","estimated_value":1500,"services_interested_in":"","notes":"Test update successful","next_action":"","next_action_date":""},{"lead_id":"","date_added":"2025-10-14T18:05:55.957Z","company_name":"System Test Inc","contact_name":"Test Person","contact_email":"operator@promptish.com","contact_phone":"","industry":"","source":"Other","status":"New","estimated_value":0,"services_interested_in":"","notes":"Updated email to correct .io domain for testing","next_action":"","next_action_date":""},{"lead_id":"","date_added":"2025-10-14T18:10:26.067Z","company_name":"System Test Inc","contact_name":"Test Person","contact_email":"operator@promptish.io","contact_phone":"","industry":"","source":"Other","status":"New","estimated_value":0,"services_interested_in":"","notes":"Fresh test lead with correct .io email","next_action":"","next_action_date":""},{"lead_id":6,"date_added":"2025-10-15T03:24:42.922Z","company_name":"BatchTest Solutions","contact_name":"Jane Tester","contact_email":"jane@batchtest.io","contact_phone":"555-0123","industry":"","source":"Other","status":"New","estimated_value":2500,"services_interested_in":"","notes":"","next_action":"","next_action_date":""}]}
+[2025-10-15T03:24:52.859Z] === API CALL END ===
+[2025-10-15T03:25:02.857Z] === API CALL START ===
+[2025-10-15T03:25:02.857Z] Action: logOutreach
+[2025-10-15T03:25:02.857Z] Data: {"companyName":"BatchTest Solutions","channel":"Cold Email","notes":"Testing fix for ISSUE-008 - outreach logging should work now"}
+[2025-10-15T03:25:02.858Z] FormData: action=logOutreach&companyName=BatchTest+Solutions&channel=Cold+Email&notes=Testing+fix+for+ISSUE-008+-+outreach+logging+should+work+now
+[2025-10-15T03:25:02.858Z] API_URL: https://script.google.com/macros/s/AKfycbygKZbYbWzXt66xf-h8dDv1-EYq35kphbgN3f1ZRzymmSWd3MgHIn0e6FTM3Glw_WeIuw/exec
+[2025-10-15T03:25:04.784Z] Response status: 200
+[2025-10-15T03:25:04.785Z] Response ok: true
+[2025-10-15T03:25:04.861Z] Response text length: 0
+[2025-10-15T03:25:04.862Z] Response text: 
+[2025-10-15T03:25:04.862Z] ERROR: Empty response from API
+[2025-10-15T03:25:04.862Z] ERROR in callAPI: Empty response from API
+[2025-10-15T03:25:04.862Z] ERROR stack: Error: Empty response from API
+    at callAPI (file:///C:/Users/Node1/revenue-engine-mcp/index.js:76:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async file:///C:/Users/Node1/revenue-engine-mcp/index.js:366:18
+[2025-10-15T03:25:09.951Z] === API CALL START ===
+[2025-10-15T03:25:09.952Z] Action: logOutreach
+[2025-10-15T03:25:09.952Z] Data: {"channel":"Cold Email","companyName":"BatchTest Solutions","leadId":6,"notes":"Testing fix for ISSUE-008 - outreach logging should work now"}
+[2025-10-15T03:25:09.952Z] FormData: action=logOutreach&channel=Cold+Email&companyName=BatchTest+Solutions&leadId=6&notes=Testing+fix+for+ISSUE-008+-+outreach+logging+should+work+now
+[2025-10-15T03:25:09.953Z] API_URL: https://script.google.com/macros/s/AKfycbygKZbYbWzXt66xf-h8dDv1-EYq35kphbgN3f1ZRzymmSWd3MgHIn0e6FTM3Glw_WeIuw/exec
+[2025-10-15T03:25:11.789Z] Response status: 200
+[2025-10-15T03:25:11.790Z] Response ok: true
+[2025-10-15T03:25:11.872Z] Response text length: 0
+[2025-10-15T03:25:11.872Z] Response text: 
+[2025-10-15T03:25:11.872Z] ERROR: Empty response from API
+[2025-10-15T03:25:11.873Z] ERROR in callAPI: Empty response from API
+[2025-10-15T03:25:11.873Z] ERROR stack: Error: Empty response from API
+    at callAPI (file:///C:/Users/Node1/revenue-engine-mcp/index.js:76:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async file:///C:/Users/Node1/revenue-engine-mcp/index.js:366:18
+[2025-10-15T03:25:18.962Z] === API CALL START ===
+[2025-10-15T03:25:18.962Z] Action: logOutreach
+[2025-10-15T03:25:18.963Z] Data: {"channel":"LinkedIn","companyName":"BatchTest Solutions"}
+[2025-10-15T03:25:18.963Z] FormData: action=logOutreach&channel=LinkedIn&companyName=BatchTest+Solutions
+[2025-10-15T03:25:18.963Z] API_URL: https://script.google.com/macros/s/AKfycbygKZbYbWzXt66xf-h8dDv1-EYq35kphbgN3f1ZRzymmSWd3MgHIn0e6FTM3Glw_WeIuw/exec
+[2025-10-15T03:25:21.296Z] Response status: 200
+[2025-10-15T03:25:21.296Z] Response ok: true
+[2025-10-15T03:25:21.357Z] Response text length: 0
+[2025-10-15T03:25:21.357Z] Response text: 
+[2025-10-15T03:25:21.357Z] ERROR: Empty response from API
+[2025-10-15T03:25:21.357Z] ERROR in callAPI: Empty response from API
+[2025-10-15T03:25:21.358Z] ERROR stack: Error: Empty response from API
+    at callAPI (file:///C:/Users/Node1/revenue-engine-mcp/index.js:76:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async file:///C:/Users/Node1/revenue-engine-mcp/index.js:366:18
+[2025-10-15T03:25:33.902Z] === API CALL START ===
+[2025-10-15T03:25:33.902Z] Action: sendEmail
+[2025-10-15T03:25:33.903Z] Data: {"to":"jane@batchtest.io","subject":"Testing Auto-Status Update","body":"This email should automatically update the lead status to Contacted"}
+[2025-10-15T03:25:33.903Z] FormData: action=sendEmail&to=jane%40batchtest.io&subject=Testing+Auto-Status+Update&body=This+email+should+automatically+update+the+lead+status+to+Contacted
+[2025-10-15T03:25:33.903Z] API_URL: https://script.google.com/macros/s/AKfycbygKZbYbWzXt66xf-h8dDv1-EYq35kphbgN3f1ZRzymmSWd3MgHIn0e6FTM3Glw_WeIuw/exec
+[2025-10-15T03:25:37.251Z] Response status: 200
+[2025-10-15T03:25:37.252Z] Response ok: true
+[2025-10-15T03:25:37.320Z] Response text length: 137
+[2025-10-15T03:25:37.320Z] Response text: {"success":true,"message":"Email sent and logged successfully. Lead status updated to Contacted.","timestamp":"2025-10-15T03:25:37.368Z"}
+[2025-10-15T03:25:37.321Z] Parsed successfully: {"success":true,"message":"Email sent and logged successfully. Lead status updated to Contacted.","timestamp":"2025-10-15T03:25:37.368Z"}
+[2025-10-15T03:25:37.321Z] === API CALL END ===
+[2025-10-15T03:25:49.306Z] === API CALL START ===
+[2025-10-15T03:25:49.307Z] Action: getPipeline
+[2025-10-15T03:25:49.307Z] Data: {}
+[2025-10-15T03:25:49.307Z] FormData: action=getPipeline
+[2025-10-15T03:25:49.307Z] API_URL: https://script.google.com/macros/s/AKfycbygKZbYbWzXt66xf-h8dDv1-EYq35kphbgN3f1ZRzymmSWd3MgHIn0e6FTM3Glw_WeIuw/exec
+[2025-10-15T03:25:52.198Z] Response status: 200
+[2025-10-15T03:25:52.199Z] Response ok: true
+[2025-10-15T03:25:52.256Z] Response text length: 1747
+[2025-10-15T03:25:52.256Z] Response text: {"leads":[{"lead_id":"","date_added":"2025-10-14T10:15:53.593Z","company_name":"Test Corp","contact_name":"Test Person","contact_email":"test@example.com","contact_phone":"","industry":"","source":"Other","status":"New","estimated_value":1500,"services_interested_in":"Website Development","notes":"Manual Test","next_action":"","next_action_date":""},{"lead_id":"","date_added":"2025-10-14T17:57:21.754Z","company_name":"Test Corp","contact_name":"John Test","contact_email":"test@example.com","contact_phone":"","industry":"","source":"Other","status":"Contacted","estimated_value":1500,"services_interested_in":"","notes":"Test update successful","next_action":"","next_action_date":""},{"lead_id":"","date_added":"2025-10-14T18:05:55.957Z","company_name":"System Test Inc","contact_name":"Test Person","contact_email":"operator@promptish.com","contact_phone":"","industry":"","source":"Other","status":"New","estimated_value":0,"services_interested_in":"","notes":"Updated email to correct .io domain for testing","next_action":"","next_action_date":""},{"lead_id":"","date_added":"2025-10-14T18:10:26.067Z","company_name":"System Test Inc","contact_name":"Test Person","contact_email":"operator@promptish.io","contact_phone":"","industry":"","source":"Other","status":"New","estimated_value":0,"services_interested_in":"","notes":"Fresh test lead with correct .io email","next_action":"","next_action_date":""},{"lead_id":6,"date_added":"2025-10-15T03:24:42.922Z","company_name":"BatchTest Solutions","contact_name":"Jane Tester","contact_email":"jane@batchtest.io","contact_phone":"555-0123","industry":"","source":"Other","status":"New","estimated_value":2500,"services_interested_in":"","notes":"","next_action":"","next_action_date":""}]}
+[2025-10-15T03:25:52.256Z] Parsed successfully: {"leads":[{"lead_id":"","date_added":"2025-10-14T10:15:53.593Z","company_name":"Test Corp","contact_name":"Test Person","contact_email":"test@example.com","contact_phone":"","industry":"","source":"Other","status":"New","estimated_value":1500,"services_interested_in":"Website Development","notes":"Manual Test","next_action":"","next_action_date":""},{"lead_id":"","date_added":"2025-10-14T17:57:21.754Z","company_name":"Test Corp","contact_name":"John Test","contact_email":"test@example.com","contact_phone":"","industry":"","source":"Other","status":"Contacted","estimated_value":1500,"services_interested_in":"","notes":"Test update successful","next_action":"","next_action_date":""},{"lead_id":"","date_added":"2025-10-14T18:05:55.957Z","company_name":"System Test Inc","contact_name":"Test Person","contact_email":"operator@promptish.com","contact_phone":"","industry":"","source":"Other","status":"New","estimated_value":0,"services_interested_in":"","notes":"Updated email to correct .io domain for testing","next_action":"","next_action_date":""},{"lead_id":"","date_added":"2025-10-14T18:10:26.067Z","company_name":"System Test Inc","contact_name":"Test Person","contact_email":"operator@promptish.io","contact_phone":"","industry":"","source":"Other","status":"New","estimated_value":0,"services_interested_in":"","notes":"Fresh test lead with correct .io email","next_action":"","next_action_date":""},{"lead_id":6,"date_added":"2025-10-15T03:24:42.922Z","company_name":"BatchTest Solutions","contact_name":"Jane Tester","contact_email":"jane@batchtest.io","contact_phone":"555-0123","industry":"","source":"Other","status":"New","estimated_value":2500,"services_interested_in":"","notes":"","next_action":"","next_action_date":""}]}
+[2025-10-15T03:25:52.256Z] === API CALL END ===
+[2025-10-15T03:26:06.935Z] === API CALL START ===
+[2025-10-15T03:26:06.935Z] Action: getPipeline
+[2025-10-15T03:26:06.936Z] Data: {}
+[2025-10-15T03:26:06.936Z] FormData: action=getPipeline
+[2025-10-15T03:26:06.936Z] API_URL: https://script.google.com/macros/s/AKfycbygKZbYbWzXt66xf-h8dDv1-EYq35kphbgN3f1ZRzymmSWd3MgHIn0e6FTM3Glw_WeIuw/exec
+[2025-10-15T03:26:09.184Z] Response status: 200
+[2025-10-15T03:26:09.185Z] Response ok: true
+[2025-10-15T03:26:09.258Z] Response text length: 1747
+[2025-10-15T03:26:09.259Z] Response text: {"leads":[{"lead_id":"","date_added":"2025-10-14T10:15:53.593Z","company_name":"Test Corp","contact_name":"Test Person","contact_email":"test@example.com","contact_phone":"","industry":"","source":"Other","status":"New","estimated_value":1500,"services_interested_in":"Website Development","notes":"Manual Test","next_action":"","next_action_date":""},{"lead_id":"","date_added":"2025-10-14T17:57:21.754Z","company_name":"Test Corp","contact_name":"John Test","contact_email":"test@example.com","contact_phone":"","industry":"","source":"Other","status":"Contacted","estimated_value":1500,"services_interested_in":"","notes":"Test update successful","next_action":"","next_action_date":""},{"lead_id":"","date_added":"2025-10-14T18:05:55.957Z","company_name":"System Test Inc","contact_name":"Test Person","contact_email":"operator@promptish.com","contact_phone":"","industry":"","source":"Other","status":"New","estimated_value":0,"services_interested_in":"","notes":"Updated email to correct .io domain for testing","next_action":"","next_action_date":""},{"lead_id":"","date_added":"2025-10-14T18:10:26.067Z","company_name":"System Test Inc","contact_name":"Test Person","contact_email":"operator@promptish.io","contact_phone":"","industry":"","source":"Other","status":"New","estimated_value":0,"services_interested_in":"","notes":"Fresh test lead with correct .io email","next_action":"","next_action_date":""},{"lead_id":6,"date_added":"2025-10-15T03:24:42.922Z","company_name":"BatchTest Solutions","contact_name":"Jane Tester","contact_email":"jane@batchtest.io","contact_phone":"555-0123","industry":"","source":"Other","status":"New","estimated_value":2500,"services_interested_in":"","notes":"","next_action":"","next_action_date":""}]}
+[2025-10-15T03:26:09.259Z] Parsed successfully: {"leads":[{"lead_id":"","date_added":"2025-10-14T10:15:53.593Z","company_name":"Test Corp","contact_name":"Test Person","contact_email":"test@example.com","contact_phone":"","industry":"","source":"Other","status":"New","estimated_value":1500,"services_interested_in":"Website Development","notes":"Manual Test","next_action":"","next_action_date":""},{"lead_id":"","date_added":"2025-10-14T17:57:21.754Z","company_name":"Test Corp","contact_name":"John Test","contact_email":"test@example.com","contact_phone":"","industry":"","source":"Other","status":"Contacted","estimated_value":1500,"services_interested_in":"","notes":"Test update successful","next_action":"","next_action_date":""},{"lead_id":"","date_added":"2025-10-14T18:05:55.957Z","company_name":"System Test Inc","contact_name":"Test Person","contact_email":"operator@promptish.com","contact_phone":"","industry":"","source":"Other","status":"New","estimated_value":0,"services_interested_in":"","notes":"Updated email to correct .io domain for testing","next_action":"","next_action_date":""},{"lead_id":"","date_added":"2025-10-14T18:10:26.067Z","company_name":"System Test Inc","contact_name":"Test Person","contact_email":"operator@promptish.io","contact_phone":"","industry":"","source":"Other","status":"New","estimated_value":0,"services_interested_in":"","notes":"Fresh test lead with correct .io email","next_action":"","next_action_date":""},{"lead_id":6,"date_added":"2025-10-15T03:24:42.922Z","company_name":"BatchTest Solutions","contact_name":"Jane Tester","contact_email":"jane@batchtest.io","contact_phone":"555-0123","industry":"","source":"Other","status":"New","estimated_value":2500,"services_interested_in":"","notes":"","next_action":"","next_action_date":""}]}
+[2025-10-15T03:26:09.259Z] === API CALL END ===
+[2025-10-15T03:30:04.233Z] === API CALL START ===
+[2025-10-15T03:30:04.235Z] Action: sendEmail
+[2025-10-15T03:30:04.235Z] Data: {"to":"jane@batchtest.io","subject":"Second Test","body":"Testing auto-status with email lookup"}
+[2025-10-15T03:30:04.236Z] FormData: action=sendEmail&to=jane%40batchtest.io&subject=Second+Test&body=Testing+auto-status+with+email+lookup
+[2025-10-15T03:30:04.236Z] API_URL: https://script.google.com/macros/s/AKfycbygKZbYbWzXt66xf-h8dDv1-EYq35kphbgN3f1ZRzymmSWd3MgHIn0e6FTM3Glw_WeIuw/exec
+[2025-10-15T03:30:07.820Z] Response status: 200
+[2025-10-15T03:30:07.820Z] Response ok: true
+[2025-10-15T03:30:07.901Z] Response text length: 151
+[2025-10-15T03:30:07.902Z] Response text: {"success":true,"message":"Email sent and logged successfully. Lead #6 status updated to Contacted.","leadId":6,"timestamp":"2025-10-15T03:30:07.616Z"}
+[2025-10-15T03:30:07.902Z] Parsed successfully: {"success":true,"message":"Email sent and logged successfully. Lead #6 status updated to Contacted.","leadId":6,"timestamp":"2025-10-15T03:30:07.616Z"}
+[2025-10-15T03:30:07.902Z] === API CALL END ===
+[2025-10-15T03:30:13.318Z] === API CALL START ===
+[2025-10-15T03:30:13.318Z] Action: getPipeline
+[2025-10-15T03:30:13.318Z] Data: {}
+[2025-10-15T03:30:13.318Z] FormData: action=getPipeline
+[2025-10-15T03:30:13.319Z] API_URL: https://script.google.com/macros/s/AKfycbygKZbYbWzXt66xf-h8dDv1-EYq35kphbgN3f1ZRzymmSWd3MgHIn0e6FTM3Glw_WeIuw/exec
+[2025-10-15T03:30:15.966Z] Response status: 200
+[2025-10-15T03:30:15.967Z] Response ok: true
+[2025-10-15T03:30:16.035Z] Response text length: 1753
+[2025-10-15T03:30:16.035Z] Response text: {"leads":[{"lead_id":"","date_added":"2025-10-14T10:15:53.593Z","company_name":"Test Corp","contact_name":"Test Person","contact_email":"test@example.com","contact_phone":"","industry":"","source":"Other","status":"New","estimated_value":1500,"services_interested_in":"Website Development","notes":"Manual Test","next_action":"","next_action_date":""},{"lead_id":"","date_added":"2025-10-14T17:57:21.754Z","company_name":"Test Corp","contact_name":"John Test","contact_email":"test@example.com","contact_phone":"","industry":"","source":"Other","status":"Contacted","estimated_value":1500,"services_interested_in":"","notes":"Test update successful","next_action":"","next_action_date":""},{"lead_id":"","date_added":"2025-10-14T18:05:55.957Z","company_name":"System Test Inc","contact_name":"Test Person","contact_email":"operator@promptish.com","contact_phone":"","industry":"","source":"Other","status":"New","estimated_value":0,"services_interested_in":"","notes":"Updated email to correct .io domain for testing","next_action":"","next_action_date":""},{"lead_id":"","date_added":"2025-10-14T18:10:26.067Z","company_name":"System Test Inc","contact_name":"Test Person","contact_email":"operator@promptish.io","contact_phone":"","industry":"","source":"Other","status":"New","estimated_value":0,"services_interested_in":"","notes":"Fresh test lead with correct .io email","next_action":"","next_action_date":""},{"lead_id":6,"date_added":"2025-10-15T03:24:42.922Z","company_name":"BatchTest Solutions","contact_name":"Jane Tester","contact_email":"jane@batchtest.io","contact_phone":"555-0123","industry":"","source":"Other","status":"Contacted","estimated_value":2500,"services_interested_in":"","notes":"","next_action":"","next_action_date":""}]}
+[2025-10-15T03:30:16.036Z] Parsed successfully: {"leads":[{"lead_id":"","date_added":"2025-10-14T10:15:53.593Z","company_name":"Test Corp","contact_name":"Test Person","contact_email":"test@example.com","contact_phone":"","industry":"","source":"Other","status":"New","estimated_value":1500,"services_interested_in":"Website Development","notes":"Manual Test","next_action":"","next_action_date":""},{"lead_id":"","date_added":"2025-10-14T17:57:21.754Z","company_name":"Test Corp","contact_name":"John Test","contact_email":"test@example.com","contact_phone":"","industry":"","source":"Other","status":"Contacted","estimated_value":1500,"services_interested_in":"","notes":"Test update successful","next_action":"","next_action_date":""},{"lead_id":"","date_added":"2025-10-14T18:05:55.957Z","company_name":"System Test Inc","contact_name":"Test Person","contact_email":"operator@promptish.com","contact_phone":"","industry":"","source":"Other","status":"New","estimated_value":0,"services_interested_in":"","notes":"Updated email to correct .io domain for testing","next_action":"","next_action_date":""},{"lead_id":"","date_added":"2025-10-14T18:10:26.067Z","company_name":"System Test Inc","contact_name":"Test Person","contact_email":"operator@promptish.io","contact_phone":"","industry":"","source":"Other","status":"New","estimated_value":0,"services_interested_in":"","notes":"Fresh test lead with correct .io email","next_action":"","next_action_date":""},{"lead_id":6,"date_added":"2025-10-15T03:24:42.922Z","company_name":"BatchTest Solutions","contact_name":"Jane Tester","contact_email":"jane@batchtest.io","contact_phone":"555-0123","industry":"","source":"Other","status":"Contacted","estimated_value":2500,"services_interested_in":"","notes":"","next_action":"","next_action_date":""}]}
+[2025-10-15T03:30:16.036Z] === API CALL END ===
+[2025-10-15T03:31:31.286Z] === API CALL START ===
+[2025-10-15T03:31:31.287Z] Action: logOutreach
+[2025-10-15T03:31:31.287Z] Data: {"channel":"Email","companyName":"BatchTest Solutions","leadId":6,"notes":"Testing ISSUE-008 with error logging"}
+[2025-10-15T03:31:31.287Z] FormData: action=logOutreach&channel=Email&companyName=BatchTest+Solutions&leadId=6&notes=Testing+ISSUE-008+with+error+logging
+[2025-10-15T03:31:31.287Z] API_URL: https://script.google.com/macros/s/AKfycbygKZbYbWzXt66xf-h8dDv1-EYq35kphbgN3f1ZRzymmSWd3MgHIn0e6FTM3Glw_WeIuw/exec
+[2025-10-15T03:31:34.290Z] Response status: 200
+[2025-10-15T03:31:34.290Z] Response ok: true
+[2025-10-15T03:31:34.387Z] Response text length: 0
+[2025-10-15T03:31:34.388Z] Response text: 
+[2025-10-15T03:31:34.388Z] ERROR: Empty response from API
+[2025-10-15T03:31:34.388Z] ERROR in callAPI: Empty response from API
+[2025-10-15T03:31:34.388Z] ERROR stack: Error: Empty response from API
+    at callAPI (file:///C:/Users/Node1/revenue-engine-mcp/index.js:76:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async file:///C:/Users/Node1/revenue-engine-mcp/index.js:366:18
+[2025-10-15T11:57:09.907Z] === API CALL START ===
+[2025-10-15T11:57:09.908Z] Action: logOutreach
+[2025-10-15T11:57:09.908Z] Data: {"channel":"Cold Email","companyName":"Test","notes":"Fresh deployment test"}
+[2025-10-15T11:57:09.909Z] FormData: action=logOutreach&channel=Cold+Email&companyName=Test&notes=Fresh+deployment+test
+[2025-10-15T11:57:09.909Z] API_URL: https://script.google.com/macros/s/AKfycbyfDW3tuiORSSO2Yh5OiD8XJjubjjMeSe37D6bZ2ievCFqMbiLjmnk9SUr0n1JUu7vXgw/exec
+[2025-10-15T11:57:12.882Z] Response status: 200
+[2025-10-15T11:57:12.882Z] Response ok: true
+[2025-10-15T11:57:12.889Z] Response text length: 0
+[2025-10-15T11:57:12.889Z] Response text: 
+[2025-10-15T11:57:12.889Z] ERROR: Empty response from API
+[2025-10-15T11:57:12.889Z] ERROR in callAPI: Empty response from API
+[2025-10-15T11:57:12.890Z] ERROR stack: Error: Empty response from API
+    at callAPI (file:///C:/Users/Node1/revenue-engine-mcp/index.js:76:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async file:///C:/Users/Node1/revenue-engine-mcp/index.js:366:18
+[2025-10-15T12:05:38.546Z] === API CALL START ===
+[2025-10-15T12:05:38.547Z] Action: logOutreach
+[2025-10-15T12:05:38.548Z] Data: {"channel":"Cold Email","companyName":"Company Test","notes":"Fresh deployment test"}
+[2025-10-15T12:05:38.548Z] FormData: action=logOutreach&channel=Cold+Email&companyName=Company+Test&notes=Fresh+deployment+test
+[2025-10-15T12:05:38.548Z] API_URL: https://script.google.com/macros/s/AKfycbyfDW3tuiORSSO2Yh5OiD8XJjubjjMeSe37D6bZ2ievCFqMbiLjmnk9SUr0n1JUu7vXgw/exec
+[2025-10-15T12:05:41.538Z] Response status: 200
+[2025-10-15T12:05:41.538Z] Response ok: true
+[2025-10-15T12:05:41.563Z] Response text length: 0
+[2025-10-15T12:05:41.563Z] Response text: 
+[2025-10-15T12:05:41.564Z] ERROR: Empty response from API
+[2025-10-15T12:05:41.564Z] ERROR in callAPI: Empty response from API
+[2025-10-15T12:05:41.564Z] ERROR stack: Error: Empty response from API
+    at callAPI (file:///C:/Users/Node1/revenue-engine-mcp/index.js:76:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async file:///C:/Users/Node1/revenue-engine-mcp/index.js:366:18
+[2025-10-15T12:15:11.904Z] === API CALL START ===
+[2025-10-15T12:15:11.905Z] Action: logOutreach
+[2025-10-15T12:15:11.905Z] Data: {"channel":"Cold Email","companyName":"Test","notes":"URL fix test"}
+[2025-10-15T12:15:11.905Z] FormData: action=logOutreach&channel=Cold+Email&companyName=Test&notes=URL+fix+test
+[2025-10-15T12:15:11.905Z] API_URL: https://script.google.com/macros/s/AKfycbyfDW3tuiORSSO2Yh5OiD8XJjubjjMeSe37D6bZ2ievCFqMbiLjmnk9SUr0n1JUu7vXgw/exec
+[2025-10-15T12:15:15.539Z] Response status: 200
+[2025-10-15T12:15:15.540Z] Response ok: true
+[2025-10-15T12:15:15.568Z] Response text length: 0
+[2025-10-15T12:15:15.569Z] Response text: 
+[2025-10-15T12:15:15.569Z] ERROR: Empty response from API
+[2025-10-15T12:15:15.569Z] ERROR in callAPI: Empty response from API
+[2025-10-15T12:15:15.569Z] ERROR stack: Error: Empty response from API
+    at callAPI (file:///C:/Users/Node1/revenue-engine-mcp/index.js:76:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async file:///C:/Users/Node1/revenue-engine-mcp/index.js:366:18
+[2025-10-15T12:26:36.585Z] === API CALL START ===
+[2025-10-15T12:26:36.587Z] Action: logOutreach
+[2025-10-15T12:26:36.587Z] Data: {"channel":"Cold Email","companyName":"Final Test Company","notes":"Testing Logger.log"}
+[2025-10-15T12:26:36.587Z] FormData: action=logOutreach&channel=Cold+Email&companyName=Final+Test+Company&notes=Testing+Logger.log
+[2025-10-15T12:26:36.587Z] API_URL: https://script.google.com/macros/s/AKfycbyfDW3tuiORSSO2Yh5OiD8XJjubjjMeSe37D6bZ2ievCFqMbiLjmnk9SUr0n1JUu7vXgw/exec
+[2025-10-15T12:26:38.829Z] Response status: 200
+[2025-10-15T12:26:38.830Z] Response ok: true
+[2025-10-15T12:26:38.854Z] Response text length: 0
+[2025-10-15T12:26:38.854Z] Response text: 
+[2025-10-15T12:26:38.855Z] ERROR: Empty response from API
+[2025-10-15T12:26:38.855Z] ERROR in callAPI: Empty response from API
+[2025-10-15T12:26:38.855Z] ERROR stack: Error: Empty response from API
+    at callAPI (file:///C:/Users/Node1/revenue-engine-mcp/index.js:76:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async file:///C:/Users/Node1/revenue-engine-mcp/index.js:366:18
+[2025-10-15T12:35:56.495Z] === API CALL START ===
+[2025-10-15T12:35:56.495Z] Action: getDashboard
+[2025-10-15T12:35:56.495Z] Data: {}
+[2025-10-15T12:35:56.496Z] FormData: action=getDashboard
+[2025-10-15T12:35:56.496Z] API_URL: https://script.google.com/macros/s/AKfycbyfDW3tuiORSSO2Yh5OiD8XJjubjjMeSe37D6bZ2ievCFqMbiLjmnk9SUr0n1JUu7vXgw/exec
+[2025-10-15T12:35:59.707Z] Response status: 200
+[2025-10-15T12:35:59.707Z] Response ok: true
+[2025-10-15T12:35:59.714Z] Response text length: 232
+[2025-10-15T12:35:59.715Z] Response text: {"revenue":{"goal":5000,"closed":0,"paid":0,"remaining":5000,"progress":0,"daysRemaining":25},"tasks":{"dueToday":0,"overdue":3,"highPriority":3},"pipeline":{"activeLeads":5,"proposalsSent":0},"timestamp":"2025-10-15T12:35:59.475Z"}
+[2025-10-15T12:35:59.715Z] Parsed successfully: {"revenue":{"goal":5000,"closed":0,"paid":0,"remaining":5000,"progress":0,"daysRemaining":25},"tasks":{"dueToday":0,"overdue":3,"highPriority":3},"pipeline":{"activeLeads":5,"proposalsSent":0},"timestamp":"2025-10-15T12:35:59.475Z"}
+[2025-10-15T12:35:59.715Z] === API CALL END ===
+[2025-10-15T12:36:04.484Z] === API CALL START ===
+[2025-10-15T12:36:04.485Z] Action: getPipeline
+[2025-10-15T12:36:04.485Z] Data: {}
+[2025-10-15T12:36:04.485Z] FormData: action=getPipeline
+[2025-10-15T12:36:04.485Z] API_URL: https://script.google.com/macros/s/AKfycbyfDW3tuiORSSO2Yh5OiD8XJjubjjMeSe37D6bZ2ievCFqMbiLjmnk9SUr0n1JUu7vXgw/exec
+[2025-10-15T12:36:08.405Z] Response status: 200
+[2025-10-15T12:36:08.405Z] Response ok: true
+[2025-10-15T12:36:08.410Z] Response text length: 1753
+[2025-10-15T12:36:08.410Z] Response text: {"leads":[{"lead_id":"","date_added":"2025-10-14T10:15:53.593Z","company_name":"Test Corp","contact_name":"Test Person","contact_email":"test@example.com","contact_phone":"","industry":"","source":"Other","status":"New","estimated_value":1500,"services_interested_in":"Website Development","notes":"Manual Test","next_action":"","next_action_date":""},{"lead_id":"","date_added":"2025-10-14T17:57:21.754Z","company_name":"Test Corp","contact_name":"John Test","contact_email":"test@example.com","contact_phone":"","industry":"","source":"Other","status":"Contacted","estimated_value":1500,"services_interested_in":"","notes":"Test update successful","next_action":"","next_action_date":""},{"lead_id":"","date_added":"2025-10-14T18:05:55.957Z","company_name":"System Test Inc","contact_name":"Test Person","contact_email":"operator@promptish.com","contact_phone":"","industry":"","source":"Other","status":"New","estimated_value":0,"services_interested_in":"","notes":"Updated email to correct .io domain for testing","next_action":"","next_action_date":""},{"lead_id":"","date_added":"2025-10-14T18:10:26.067Z","company_name":"System Test Inc","contact_name":"Test Person","contact_email":"operator@promptish.io","contact_phone":"","industry":"","source":"Other","status":"New","estimated_value":0,"services_interested_in":"","notes":"Fresh test lead with correct .io email","next_action":"","next_action_date":""},{"lead_id":6,"date_added":"2025-10-15T03:24:42.922Z","company_name":"BatchTest Solutions","contact_name":"Jane Tester","contact_email":"jane@batchtest.io","contact_phone":"555-0123","industry":"","source":"Other","status":"Contacted","estimated_value":2500,"services_interested_in":"","notes":"","next_action":"","next_action_date":""}]}
+[2025-10-15T12:36:08.411Z] Parsed successfully: {"leads":[{"lead_id":"","date_added":"2025-10-14T10:15:53.593Z","company_name":"Test Corp","contact_name":"Test Person","contact_email":"test@example.com","contact_phone":"","industry":"","source":"Other","status":"New","estimated_value":1500,"services_interested_in":"Website Development","notes":"Manual Test","next_action":"","next_action_date":""},{"lead_id":"","date_added":"2025-10-14T17:57:21.754Z","company_name":"Test Corp","contact_name":"John Test","contact_email":"test@example.com","contact_phone":"","industry":"","source":"Other","status":"Contacted","estimated_value":1500,"services_interested_in":"","notes":"Test update successful","next_action":"","next_action_date":""},{"lead_id":"","date_added":"2025-10-14T18:05:55.957Z","company_name":"System Test Inc","contact_name":"Test Person","contact_email":"operator@promptish.com","contact_phone":"","industry":"","source":"Other","status":"New","estimated_value":0,"services_interested_in":"","notes":"Updated email to correct .io domain for testing","next_action":"","next_action_date":""},{"lead_id":"","date_added":"2025-10-14T18:10:26.067Z","company_name":"System Test Inc","contact_name":"Test Person","contact_email":"operator@promptish.io","contact_phone":"","industry":"","source":"Other","status":"New","estimated_value":0,"services_interested_in":"","notes":"Fresh test lead with correct .io email","next_action":"","next_action_date":""},{"lead_id":6,"date_added":"2025-10-15T03:24:42.922Z","company_name":"BatchTest Solutions","contact_name":"Jane Tester","contact_email":"jane@batchtest.io","contact_phone":"555-0123","industry":"","source":"Other","status":"Contacted","estimated_value":2500,"services_interested_in":"","notes":"","next_action":"","next_action_date":""}]}
+[2025-10-15T12:36:08.411Z] === API CALL END ===
+[2025-10-15T12:36:15.703Z] === API CALL START ===
+[2025-10-15T12:36:15.703Z] Action: addLead
+[2025-10-15T12:36:15.704Z] Data: {"companyName":"Function Test Corp","contactName":"Test User","contactEmail":"test@functiontest.io","contactPhone":"555-9999","estimatedValue":3000}
+[2025-10-15T12:36:15.704Z] FormData: action=addLead&companyName=Function+Test+Corp&contactName=Test+User&contactEmail=test%40functiontest.io&contactPhone=555-9999&estimatedValue=3000
+[2025-10-15T12:36:15.704Z] API_URL: https://script.google.com/macros/s/AKfycbyfDW3tuiORSSO2Yh5OiD8XJjubjjMeSe37D6bZ2ievCFqMbiLjmnk9SUr0n1JUu7vXgw/exec
+[2025-10-15T12:36:18.566Z] Response status: 200
+[2025-10-15T12:36:18.567Z] Response ok: true
+[2025-10-15T12:36:18.586Z] Response text length: 63
+[2025-10-15T12:36:18.586Z] Response text: {"success":true,"leadId":7,"message":"Lead added successfully"}
+[2025-10-15T12:36:18.586Z] Parsed successfully: {"success":true,"leadId":7,"message":"Lead added successfully"}
+[2025-10-15T12:36:18.586Z] === API CALL END ===
+[2025-10-15T12:36:23.348Z] === API CALL START ===
+[2025-10-15T12:36:23.348Z] Action: updateLead
+[2025-10-15T12:36:23.348Z] Data: {"leadId":7,"status":"Contacted"}
+[2025-10-15T12:36:23.348Z] FormData: action=updateLead&leadId=7&status=Contacted
+[2025-10-15T12:36:23.349Z] API_URL: https://script.google.com/macros/s/AKfycbyfDW3tuiORSSO2Yh5OiD8XJjubjjMeSe37D6bZ2ievCFqMbiLjmnk9SUr0n1JUu7vXgw/exec
+[2025-10-15T12:36:25.553Z] Response status: 200
+[2025-10-15T12:36:25.553Z] Response ok: true
+[2025-10-15T12:36:25.582Z] Response text length: 54
+[2025-10-15T12:36:25.582Z] Response text: {"success":true,"message":"Lead updated successfully"}
+[2025-10-15T12:36:25.583Z] Parsed successfully: {"success":true,"message":"Lead updated successfully"}
+[2025-10-15T12:36:25.583Z] === API CALL END ===
+[2025-10-15T12:36:31.027Z] === API CALL START ===
+[2025-10-15T12:36:31.027Z] Action: logOutreach
+[2025-10-15T12:36:31.027Z] Data: {"channel":"Cold Email","companyName":"Function Test Corp","notes":"Function testing","leadId":7}
+[2025-10-15T12:36:31.027Z] FormData: action=logOutreach&channel=Cold+Email&companyName=Function+Test+Corp&notes=Function+testing&leadId=7
+[2025-10-15T12:36:31.027Z] API_URL: https://script.google.com/macros/s/AKfycbyfDW3tuiORSSO2Yh5OiD8XJjubjjMeSe37D6bZ2ievCFqMbiLjmnk9SUr0n1JUu7vXgw/exec
+[2025-10-15T12:36:33.079Z] Response status: 200
+[2025-10-15T12:36:33.080Z] Response ok: true
+[2025-10-15T12:36:33.095Z] Response text length: 0
+[2025-10-15T12:36:33.095Z] Response text: 
+[2025-10-15T12:36:33.095Z] ERROR: Empty response from API
+[2025-10-15T12:36:33.095Z] ERROR in callAPI: Empty response from API
+[2025-10-15T12:36:33.096Z] ERROR stack: Error: Empty response from API
+    at callAPI (file:///C:/Users/Node1/revenue-engine-mcp/index.js:76:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async file:///C:/Users/Node1/revenue-engine-mcp/index.js:366:18
+[2025-10-15T12:36:38.381Z] === API CALL START ===
+[2025-10-15T12:36:38.381Z] Action: addTask
+[2025-10-15T12:36:38.381Z] Data: {"taskDescription":"Follow up with Function Test Corp","priority":"High","dueDate":"2025-10-16"}
+[2025-10-15T12:36:38.382Z] FormData: action=addTask&taskDescription=Follow+up+with+Function+Test+Corp&priority=High&dueDate=2025-10-16
+[2025-10-15T12:36:38.382Z] API_URL: https://script.google.com/macros/s/AKfycbyfDW3tuiORSSO2Yh5OiD8XJjubjjMeSe37D6bZ2ievCFqMbiLjmnk9SUr0n1JUu7vXgw/exec
+[2025-10-15T12:36:41.398Z] Response status: 200
+[2025-10-15T12:36:41.399Z] Response ok: true
+[2025-10-15T12:36:41.414Z] Response text length: 64
+[2025-10-15T12:36:41.415Z] Response text: {"success":true,"taskId":55,"message":"Task added successfully"}
+[2025-10-15T12:36:41.415Z] Parsed successfully: {"success":true,"taskId":55,"message":"Task added successfully"}
+[2025-10-15T12:36:41.415Z] === API CALL END ===
+[2025-10-15T12:36:58.434Z] === API CALL START ===
+[2025-10-15T12:36:58.434Z] Action: getTasks
+[2025-10-15T12:36:58.434Z] Data: {}
+[2025-10-15T12:36:58.434Z] FormData: action=getTasks
+[2025-10-15T12:36:58.434Z] API_URL: https://script.google.com/macros/s/AKfycbyfDW3tuiORSSO2Yh5OiD8XJjubjjMeSe37D6bZ2ievCFqMbiLjmnk9SUr0n1JUu7vXgw/exec
+[2025-10-15T12:37:02.216Z] Response status: 200
+[2025-10-15T12:37:02.217Z] Response ok: true
+[2025-10-15T12:37:02.222Z] Response text length: 993
+[2025-10-15T12:37:02.222Z] Response text: {"tasks":[{"task_id":"","date_created":"2025-10-14T18:01:06.096Z","task_description":"Test the system","priority":"High","due_date":"2025-10-14T07:00:00.000Z","status":"To Do","related_to":"","estimated_hours":"","actual_hours":"","notes":""},{"task_id":"","date_created":"2025-10-14T19:13:07.250Z","task_description":"Test addTask fix","priority":"High","due_date":"2025-10-14T07:00:00.000Z","status":"To Do","related_to":"","estimated_hours":"","actual_hours":"","notes":"Verifying bug fix"},{"task_id":"","date_created":"2025-10-15T02:31:25.230Z","task_description":"Test task from bug fix sprint","priority":"High","due_date":"2025-10-14T07:00:00.000Z","status":"To Do","related_to":"","estimated_hours":"","actual_hours":"","notes":""},{"task_id":"","date_created":"2025-10-15T12:36:40.978Z","task_description":"Follow up with Function Test Corp","priority":"High","due_date":"2025-10-16T07:00:00.000Z","status":"To Do","related_to":"","estimated_hours":"","actual_hours":"","notes":""}]}
+[2025-10-15T12:37:02.223Z] Parsed successfully: {"tasks":[{"task_id":"","date_created":"2025-10-14T18:01:06.096Z","task_description":"Test the system","priority":"High","due_date":"2025-10-14T07:00:00.000Z","status":"To Do","related_to":"","estimated_hours":"","actual_hours":"","notes":""},{"task_id":"","date_created":"2025-10-14T19:13:07.250Z","task_description":"Test addTask fix","priority":"High","due_date":"2025-10-14T07:00:00.000Z","status":"To Do","related_to":"","estimated_hours":"","actual_hours":"","notes":"Verifying bug fix"},{"task_id":"","date_created":"2025-10-15T02:31:25.230Z","task_description":"Test task from bug fix sprint","priority":"High","due_date":"2025-10-14T07:00:00.000Z","status":"To Do","related_to":"","estimated_hours":"","actual_hours":"","notes":""},{"task_id":"","date_created":"2025-10-15T12:36:40.978Z","task_description":"Follow up with Function Test Corp","priority":"High","due_date":"2025-10-16T07:00:00.000Z","status":"To Do","related_to":"","estimated_hours":"","actual_hours":"","notes":""}]}
+[2025-10-15T12:37:02.223Z] === API CALL END ===
+[2025-10-15T12:37:31.259Z] === API CALL START ===
+[2025-10-15T12:37:31.260Z] Action: updateTask
+[2025-10-15T12:37:31.260Z] Data: {"taskId":55,"status":"In Progress"}
+[2025-10-15T12:37:31.261Z] FormData: action=updateTask&taskId=55&status=In+Progress
+[2025-10-15T12:37:31.261Z] API_URL: https://script.google.com/macros/s/AKfycbyfDW3tuiORSSO2Yh5OiD8XJjubjjMeSe37D6bZ2ievCFqMbiLjmnk9SUr0n1JUu7vXgw/exec
+[2025-10-15T12:37:33.858Z] Response status: 200
+[2025-10-15T12:37:33.859Z] Response ok: true
+[2025-10-15T12:37:33.871Z] Response text length: 54
+[2025-10-15T12:37:33.872Z] Response text: {"success":true,"message":"Task updated successfully"}
+[2025-10-15T12:37:33.873Z] Parsed successfully: {"success":true,"message":"Task updated successfully"}
+[2025-10-15T12:37:33.873Z] === API CALL END ===
+[2025-10-15T12:37:49.087Z] === API CALL START ===
+[2025-10-15T12:37:49.088Z] Action: getTemplates
+[2025-10-15T12:37:49.089Z] Data: {}
+[2025-10-15T12:37:49.089Z] FormData: action=getTemplates
+[2025-10-15T12:37:49.090Z] API_URL: https://script.google.com/macros/s/AKfycbyfDW3tuiORSSO2Yh5OiD8XJjubjjMeSe37D6bZ2ievCFqMbiLjmnk9SUr0n1JUu7vXgw/exec
+[2025-10-15T12:37:52.494Z] Response status: 200
+[2025-10-15T12:37:52.495Z] Response ok: true
+[2025-10-15T12:37:52.501Z] Response text length: 1437
+[2025-10-15T12:37:52.501Z] Response text: {"templates":[{"template_id":"","template_name":"LinkedIn Connection v1","type":"LinkedIn","use_case":"Initial outreach","template_content":"Hi [Name], I help [industry] businesses optimize their digital operations—websites, automation, and SaaS tools. Would love to connect and learn about [Company].","times_used":0,"responses_generated":0,"response_rate_%":"","last_updated":"2025-10-09T13:03:34.717Z","notes":"Generic version"},{"template_id":"","template_name":"Cold Email - Website Audit","type":"Email","use_case":"Value offer","template_content":"Subject: Quick question about [Company]'s website\n\nHi [Name],\n\nI was looking at [Company]'s website and noticed [specific observation]. I help [industry] businesses optimize their digital presence.\n\nWould you be open to a free 15-minute audit? I'll show you 2-3 quick wins.\n\nBest,\n[Your Name]","times_used":0,"responses_generated":0,"response_rate_%":"","last_updated":"2025-10-09T13:03:34.717Z","notes":"Personalized approach"},{"template_id":"","template_name":"Discovery Call Script","type":"Script","use_case":"First call","template_content":"1. What's your biggest challenge with [websites/automation/software]?\n2. What have you tried so far?\n3. What would success look like?\n4. Walk through solution\n5. Discuss pricing & next steps","times_used":0,"responses_generated":0,"response_rate_%":"","last_updated":"2025-10-09T13:03:34.717Z","notes":"Basic structure"}]}
+[2025-10-15T12:37:52.502Z] Parsed successfully: {"templates":[{"template_id":"","template_name":"LinkedIn Connection v1","type":"LinkedIn","use_case":"Initial outreach","template_content":"Hi [Name], I help [industry] businesses optimize their digital operations—websites, automation, and SaaS tools. Would love to connect and learn about [Company].","times_used":0,"responses_generated":0,"response_rate_%":"","last_updated":"2025-10-09T13:03:34.717Z","notes":"Generic version"},{"template_id":"","template_name":"Cold Email - Website Audit","type":"Email","use_case":"Value offer","template_content":"Subject: Quick question about [Company]'s website\n\nHi [Name],\n\nI was looking at [Company]'s website and noticed [specific observation]. I help [industry] businesses optimize their digital presence.\n\nWould you be open to a free 15-minute audit? I'll show you 2-3 quick wins.\n\nBest,\n[Your Name]","times_used":0,"responses_generated":0,"response_rate_%":"","last_updated":"2025-10-09T13:03:34.717Z","notes":"Personalized approach"},{"template_id":"","template_name":"Discovery Call Script","type":"Script","use_case":"First call","template_content":"1. What's your biggest challenge with [websites/automation/software]?\n2. What have you tried so far?\n3. What would success look like?\n4. Walk through solution\n5. Discuss pricing & next steps","times_used":0,"responses_generated":0,"response_rate_%":"","last_updated":"2025-10-09T13:03:34.717Z","notes":"Basic structure"}]}
+[2025-10-15T12:37:52.502Z] === API CALL END ===
+[2025-10-15T12:38:11.239Z] === API CALL START ===
+[2025-10-15T12:38:11.240Z] Action: sendEmail
+[2025-10-15T12:38:11.240Z] Data: {"body":"Testing auto-status","subject":"Function Test","to":"test@functiontest.io"}
+[2025-10-15T12:38:11.240Z] FormData: action=sendEmail&body=Testing+auto-status&subject=Function+Test&to=test%40functiontest.io
+[2025-10-15T12:38:11.240Z] API_URL: https://script.google.com/macros/s/AKfycbyfDW3tuiORSSO2Yh5OiD8XJjubjjMeSe37D6bZ2ievCFqMbiLjmnk9SUr0n1JUu7vXgw/exec
+[2025-10-15T12:38:14.503Z] Response status: 200
+[2025-10-15T12:38:14.504Z] Response ok: true
+[2025-10-15T12:38:14.518Z] Response text length: 151
+[2025-10-15T12:38:14.520Z] Response text: {"success":true,"message":"Email sent and logged successfully. Lead #7 status updated to Contacted.","leadId":7,"timestamp":"2025-10-15T12:38:14.423Z"}
+[2025-10-15T12:38:14.520Z] Parsed successfully: {"success":true,"message":"Email sent and logged successfully. Lead #7 status updated to Contacted.","leadId":7,"timestamp":"2025-10-15T12:38:14.423Z"}
+[2025-10-15T12:38:14.520Z] === API CALL END ===
+[2025-10-15T12:38:19.850Z] === API CALL START ===
+[2025-10-15T12:38:19.851Z] Action: searchGmail
+[2025-10-15T12:38:19.852Z] Data: {"maxResults":5,"query":"is:unread"}
+[2025-10-15T12:38:19.852Z] FormData: action=searchGmail&maxResults=5&query=is%3Aunread
+[2025-10-15T12:38:19.852Z] API_URL: https://script.google.com/macros/s/AKfycbyfDW3tuiORSSO2Yh5OiD8XJjubjjMeSe37D6bZ2ievCFqMbiLjmnk9SUr0n1JUu7vXgw/exec
+[2025-10-15T12:38:22.395Z] Response status: 200
+[2025-10-15T12:38:22.396Z] Response ok: true
+[2025-10-15T12:38:22.398Z] Response text length: 1890
+[2025-10-15T12:38:22.398Z] Response text: {"success":true,"count":5,"threads":[{"threadId":"199e7e0cc1b4b6b4","messageCount":2,"subject":"Function Test","from":"Mail Delivery Subsystem <mailer-daemon@googlemail.com>","date":"2025-10-15T12:38:14.000Z","snippet":"\r\n** Address not found **\r\n\r\nYour message wasn't delivered to test@functiontest.io because the domain functiontest.io couldn't be found. Check for typ","unread":true},{"threadId":"199e5eafdb4513b8","messageCount":2,"subject":"Second Test","from":"Mail Delivery Subsystem <mailer-daemon@googlemail.com>","date":"2025-10-15T03:30:07.000Z","snippet":"\r\n** Address not found **\r\n\r\nYour message wasn't delivered to jane@batchtest.io because the domain batchtest.io couldn't be found. Check for typos or ","unread":true},{"threadId":"199e5e6db58b85a9","messageCount":2,"subject":"Testing Auto-Status Update","from":"Mail Delivery Subsystem <mailer-daemon@googlemail.com>","date":"2025-10-15T03:25:36.000Z","snippet":"\r\n** Address not found **\r\n\r\nYour message wasn't delivered to jane@batchtest.io because the domain batchtest.io couldn't be found. Check for typos or ","unread":true},{"threadId":"199e44e618ed3798","messageCount":1,"subject":"It’s Our Mission to Help Your Business Thrive","from":"Navy Federal Business Solutions <MyBusinessSolutions@marketing.navyfederal.org>","date":"2025-10-14T19:59:24.000Z","snippet":"Navy Federal Credit Union\r\n \r\n \r\n\r\nhttps://click.marketing.navyfederal.org/?qs=b0da2e39c71fffca45794a32c41ed7533927ba6c24e9cc8f9e60c5aa0c39404237bf5f9","unread":true},{"threadId":"199e2b3aa12bc2df","messageCount":1,"subject":"You're in. Ready to Flow?","from":"Tanay from Wispr <hello@mail.wispr.ai>","date":"2025-10-14T12:30:46.000Z","snippet":"Flow Logo ( https://wisprflow.ai/ )\r\n\r\n****************************\r\nWork at the speed you think.\r\n****************************\r\n\r\nWork at the speed y","unread":true}]}
+[2025-10-15T12:38:22.399Z] Parsed successfully: {"success":true,"count":5,"threads":[{"threadId":"199e7e0cc1b4b6b4","messageCount":2,"subject":"Function Test","from":"Mail Delivery Subsystem <mailer-daemon@googlemail.com>","date":"2025-10-15T12:38:14.000Z","snippet":"\r\n** Address not found **\r\n\r\nYour message wasn't delivered to test@functiontest.io because the domain functiontest.io couldn't be found. Check for typ","unread":true},{"threadId":"199e5eafdb4513b8","messageCount":2,"subject":"Second Test","from":"Mail Delivery Subsystem <mailer-daemon@googlemail.com>","date":"2025-10-15T03:30:07.000Z","snippet":"\r\n** Address not found **\r\n\r\nYour message wasn't delivered to jane@batchtest.io because the domain batchtest.io couldn't be found. Check for typos or ","unread":true},{"threadId":"199e5e6db58b85a9","messageCount":2,"subject":"Testing Auto-Status Update","from":"Mail Delivery Subsystem <mailer-daemon@googlemail.com>","date":"2025-10-15T03:25:36.000Z","snippet":"\r\n** Address not found **\r\n\r\nYour message wasn't delivered to jane@batchtest.io because the domain batchtest.io couldn't be found. Check for typos or ","unread":true},{"threadId":"199e44e618ed3798","messageCount":1,"subject":"It’s Our Mission to Help Your Business Thrive","from":"Navy Federal Business Solutions <MyBusinessSolutions@marketing.navyfederal.org>","date":"2025-10-14T19:59:24.000Z","snippet":"Navy Federal Credit Union\r\n \r\n \r\n\r\nhttps://click.marketing.navyfederal.org/?qs=b0da2e39c71fffca45794a32c41ed7533927ba6c24e9cc8f9e60c5aa0c39404237bf5f9","unread":true},{"threadId":"199e2b3aa12bc2df","messageCount":1,"subject":"You're in. Ready to Flow?","from":"Tanay from Wispr <hello@mail.wispr.ai>","date":"2025-10-14T12:30:46.000Z","snippet":"Flow Logo ( https://wisprflow.ai/ )\r\n\r\n****************************\r\nWork at the speed you think.\r\n****************************\r\n\r\nWork at the speed y","unread":true}]}
+[2025-10-15T12:38:22.399Z] === API CALL END ===
+[2025-10-15T12:39:27.527Z] === API CALL START ===
+[2025-10-15T12:39:27.528Z] Action: addRevenue
+[2025-10-15T12:39:27.529Z] Data: {"clientName":"Function Test Corp","contractValue":3000,"leadId":7,"serviceType":"Website","status":"Proposed"}
+[2025-10-15T12:39:27.529Z] FormData: action=addRevenue&clientName=Function+Test+Corp&contractValue=3000&leadId=7&serviceType=Website&status=Proposed
+[2025-10-15T12:39:27.530Z] API_URL: https://script.google.com/macros/s/AKfycbyfDW3tuiORSSO2Yh5OiD8XJjubjjMeSe37D6bZ2ievCFqMbiLjmnk9SUr0n1JUu7vXgw/exec
+[2025-10-15T12:39:30.329Z] Response status: 200
+[2025-10-15T12:39:30.329Z] Response ok: true
+[2025-10-15T12:39:30.358Z] Response text length: 61
+[2025-10-15T12:39:30.359Z] Response text: {"success":true,"message":"Revenue entry added successfully"}
+[2025-10-15T12:39:30.359Z] Parsed successfully: {"success":true,"message":"Revenue entry added successfully"}
+[2025-10-15T12:39:30.359Z] === API CALL END ===
+[2025-10-15T12:39:55.086Z] === API CALL START ===
+[2025-10-15T12:39:55.087Z] Action: logMetric
+[2025-10-15T12:39:55.087Z] Data: {"callsBooked":1,"date":"2025-10-15","outreachAttempts":10,"responses":3}
+[2025-10-15T12:39:55.087Z] FormData: action=logMetric&callsBooked=1&date=2025-10-15&outreachAttempts=10&responses=3
+[2025-10-15T12:39:55.087Z] API_URL: https://script.google.com/macros/s/AKfycbyfDW3tuiORSSO2Yh5OiD8XJjubjjMeSe37D6bZ2ievCFqMbiLjmnk9SUr0n1JUu7vXgw/exec
+[2025-10-15T12:39:57.285Z] Response status: 200
+[2025-10-15T12:39:57.285Z] Response ok: true
+[2025-10-15T12:39:57.322Z] Response text length: 56
+[2025-10-15T12:39:57.322Z] Response text: {"success":true,"message":"Metrics logged successfully"}
+[2025-10-15T12:39:57.323Z] Parsed successfully: {"success":true,"message":"Metrics logged successfully"}
+[2025-10-15T12:39:57.323Z] === API CALL END ===
+[2025-10-15T12:40:28.558Z] === API CALL START ===
+[2025-10-15T12:40:28.558Z] Action: getMetrics
+[2025-10-15T12:40:28.558Z] Data: {}
+[2025-10-15T12:40:28.561Z] FormData: action=getMetrics
+[2025-10-15T12:40:28.561Z] API_URL: https://script.google.com/macros/s/AKfycbyfDW3tuiORSSO2Yh5OiD8XJjubjjMeSe37D6bZ2ievCFqMbiLjmnk9SUr0n1JUu7vXgw/exec
+[2025-10-15T12:41:05.752Z] Response status: 200
+[2025-10-15T12:41:05.753Z] Response ok: true
+[2025-10-15T12:41:05.773Z] Response text length: 31
+[2025-10-15T12:41:05.773Z] Response text: {"error":"No action specified"}
+[2025-10-15T12:41:05.774Z] Parsed successfully: {"error":"No action specified"}
+[2025-10-15T12:41:05.774Z] === API CALL END ===
+[2025-10-15T12:41:45.079Z] === API CALL START ===
+[2025-10-15T12:41:45.081Z] Action: checkNewLeads
+[2025-10-15T12:41:45.082Z] Data: {}
+[2025-10-15T12:41:45.083Z] FormData: action=checkNewLeads
+[2025-10-15T12:41:45.084Z] API_URL: https://script.google.com/macros/s/AKfycbyfDW3tuiORSSO2Yh5OiD8XJjubjjMeSe37D6bZ2ievCFqMbiLjmnk9SUr0n1JUu7vXgw/exec
+[2025-10-15T12:41:47.251Z] Response status: 200
+[2025-10-15T12:41:47.251Z] Response ok: true
+[2025-10-15T12:41:47.282Z] Response text length: 369
+[2025-10-15T12:41:47.282Z] Response text: {"success":true,"count":2,"leads":[{"leadId":4,"dateAdded":"2025-10-14T18:05:55.957Z","companyName":"System Test Inc","contactName":"Test Person","contactEmail":"operator@promptish.com","status":"New"},{"leadId":5,"dateAdded":"2025-10-14T18:10:26.067Z","companyName":"System Test Inc","contactName":"Test Person","contactEmail":"operator@promptish.io","status":"New"}]}
+[2025-10-15T12:41:47.283Z] Parsed successfully: {"success":true,"count":2,"leads":[{"leadId":4,"dateAdded":"2025-10-14T18:05:55.957Z","companyName":"System Test Inc","contactName":"Test Person","contactEmail":"operator@promptish.com","status":"New"},{"leadId":5,"dateAdded":"2025-10-14T18:10:26.067Z","companyName":"System Test Inc","contactName":"Test Person","contactEmail":"operator@promptish.io","status":"New"}]}
+[2025-10-15T12:41:47.283Z] === API CALL END ===
+[2025-10-15T12:42:31.052Z] === API CALL START ===
+[2025-10-15T12:42:31.052Z] Action: getUpcomingMeetings
+[2025-10-15T12:42:31.052Z] Data: {}
+[2025-10-15T12:42:31.053Z] FormData: action=getUpcomingMeetings
+[2025-10-15T12:42:31.053Z] API_URL: https://script.google.com/macros/s/AKfycbyfDW3tuiORSSO2Yh5OiD8XJjubjjMeSe37D6bZ2ievCFqMbiLjmnk9SUr0n1JUu7vXgw/exec
+[2025-10-15T12:42:33.370Z] Response status: 200
+[2025-10-15T12:42:33.371Z] Response ok: true
+[2025-10-15T12:42:33.374Z] Response text length: 40
+[2025-10-15T12:42:33.374Z] Response text: {"success":true,"count":0,"meetings":[]}
+[2025-10-15T12:42:33.375Z] Parsed successfully: {"success":true,"count":0,"meetings":[]}
+[2025-10-15T12:42:33.376Z] === API CALL END ===
+[2025-10-15T13:14:45.989Z] === API CALL START ===
+[2025-10-15T13:14:45.990Z] Action: logOutreach
+[2025-10-15T13:14:45.990Z] Data: {"channel":"Cold Email","companyName":"Victory Company","notes":"Duplicate function removed!"}
+[2025-10-15T13:14:45.990Z] FormData: action=logOutreach&channel=Cold+Email&companyName=Victory+Company&notes=Duplicate+function+removed%21
+[2025-10-15T13:14:45.990Z] API_URL: https://script.google.com/macros/s/AKfycbyfDW3tuiORSSO2Yh5OiD8XJjubjjMeSe37D6bZ2ievCFqMbiLjmnk9SUr0n1JUu7vXgw/exec
+[2025-10-15T13:14:48.346Z] Response status: 200
+[2025-10-15T13:14:48.347Z] Response ok: true
+[2025-10-15T13:14:48.354Z] Response text length: 96
+[2025-10-15T13:14:48.354Z] Response text: {"success":true,"message":"Outreach logged successfully","timestamp":"2025-10-15T13:14:48.715Z"}
+[2025-10-15T13:14:48.354Z] Parsed successfully: {"success":true,"message":"Outreach logged successfully","timestamp":"2025-10-15T13:14:48.715Z"}
+[2025-10-15T13:14:48.354Z] === API CALL END ===
+[2025-10-15T13:15:46.932Z] === API CALL START ===
+[2025-10-15T13:15:46.932Z] Action: logOutreach
+[2025-10-15T13:15:46.933Z] Data: {"channel":"Cold Email","companyName":"Victory Company","notes":"Duplicate function removed!"}
+[2025-10-15T13:15:46.934Z] FormData: action=logOutreach&channel=Cold+Email&companyName=Victory+Company&notes=Duplicate+function+removed%21
+[2025-10-15T13:15:46.934Z] API_URL: https://script.google.com/macros/s/AKfycbyfDW3tuiORSSO2Yh5OiD8XJjubjjMeSe37D6bZ2ievCFqMbiLjmnk9SUr0n1JUu7vXgw/exec
+[2025-10-15T13:15:49.279Z] Response status: 200
+[2025-10-15T13:15:49.280Z] Response ok: true
+[2025-10-15T13:15:49.285Z] Response text length: 96
+[2025-10-15T13:15:49.286Z] Response text: {"success":true,"message":"Outreach logged successfully","timestamp":"2025-10-15T13:15:49.660Z"}
+[2025-10-15T13:15:49.286Z] Parsed successfully: {"success":true,"message":"Outreach logged successfully","timestamp":"2025-10-15T13:15:49.660Z"}
+[2025-10-15T13:15:49.287Z] === API CALL END ===
+[2025-10-15T13:16:43.177Z] === API CALL START ===
+[2025-10-15T13:16:43.178Z] Action: getDashboard
+[2025-10-15T13:16:43.178Z] Data: {}
+[2025-10-15T13:16:43.178Z] FormData: action=getDashboard
+[2025-10-15T13:16:43.179Z] API_URL: https://script.google.com/macros/s/AKfycbyfDW3tuiORSSO2Yh5OiD8XJjubjjMeSe37D6bZ2ievCFqMbiLjmnk9SUr0n1JUu7vXgw/exec
+[2025-10-15T13:16:45.904Z] Response status: 200
+[2025-10-15T13:16:45.905Z] Response ok: true
+[2025-10-15T13:16:45.909Z] Response text length: 232
+[2025-10-15T13:16:45.910Z] Response text: {"revenue":{"goal":5000,"closed":0,"paid":0,"remaining":5000,"progress":0,"daysRemaining":25},"tasks":{"dueToday":0,"overdue":3,"highPriority":4},"pipeline":{"activeLeads":6,"proposalsSent":0},"timestamp":"2025-10-15T13:16:46.265Z"}
+[2025-10-15T13:16:45.910Z] Parsed successfully: {"revenue":{"goal":5000,"closed":0,"paid":0,"remaining":5000,"progress":0,"daysRemaining":25},"tasks":{"dueToday":0,"overdue":3,"highPriority":4},"pipeline":{"activeLeads":6,"proposalsSent":0},"timestamp":"2025-10-15T13:16:46.265Z"}
+[2025-10-15T13:16:45.911Z] === API CALL END ===
+[2025-10-15T13:16:51.458Z] === API CALL START ===
+[2025-10-15T13:16:51.459Z] Action: getPipeline
+[2025-10-15T13:16:51.459Z] Data: {}
+[2025-10-15T13:16:51.460Z] FormData: action=getPipeline
+[2025-10-15T13:16:51.460Z] API_URL: https://script.google.com/macros/s/AKfycbyfDW3tuiORSSO2Yh5OiD8XJjubjjMeSe37D6bZ2ievCFqMbiLjmnk9SUr0n1JUu7vXgw/exec
+[2025-10-15T13:16:54.403Z] Response status: 200
+[2025-10-15T13:16:54.403Z] Response ok: true
+[2025-10-15T13:16:54.406Z] Response text length: 2089
+[2025-10-15T13:16:54.406Z] Response text: {"leads":[{"lead_id":"","date_added":"2025-10-14T10:15:53.593Z","company_name":"Test Corp","contact_name":"Test Person","contact_email":"test@example.com","contact_phone":"","industry":"","source":"Other","status":"New","estimated_value":1500,"services_interested_in":"Website Development","notes":"Manual Test","next_action":"","next_action_date":""},{"lead_id":"","date_added":"2025-10-14T17:57:21.754Z","company_name":"Test Corp","contact_name":"John Test","contact_email":"test@example.com","contact_phone":"","industry":"","source":"Other","status":"Contacted","estimated_value":1500,"services_interested_in":"","notes":"Test update successful","next_action":"","next_action_date":""},{"lead_id":"","date_added":"2025-10-14T18:05:55.957Z","company_name":"System Test Inc","contact_name":"Test Person","contact_email":"operator@promptish.com","contact_phone":"","industry":"","source":"Other","status":"New","estimated_value":0,"services_interested_in":"","notes":"Updated email to correct .io domain for testing","next_action":"","next_action_date":""},{"lead_id":"","date_added":"2025-10-14T18:10:26.067Z","company_name":"System Test Inc","contact_name":"Test Person","contact_email":"operator@promptish.io","contact_phone":"","industry":"","source":"Other","status":"New","estimated_value":0,"services_interested_in":"","notes":"Fresh test lead with correct .io email","next_action":"","next_action_date":""},{"lead_id":6,"date_added":"2025-10-15T03:24:42.922Z","company_name":"BatchTest Solutions","contact_name":"Jane Tester","contact_email":"jane@batchtest.io","contact_phone":"555-0123","industry":"","source":"Other","status":"Contacted","estimated_value":2500,"services_interested_in":"","notes":"","next_action":"","next_action_date":""},{"lead_id":7,"date_added":"2025-10-15T12:36:18.293Z","company_name":"Function Test Corp","contact_name":"Test User","contact_email":"test@functiontest.io","contact_phone":"555-9999","industry":"","source":"Other","status":"Contacted","estimated_value":3000,"services_interested_in":"","notes":"","next_action":"","next_action_date":""}]}
+[2025-10-15T13:16:54.407Z] Parsed successfully: {"leads":[{"lead_id":"","date_added":"2025-10-14T10:15:53.593Z","company_name":"Test Corp","contact_name":"Test Person","contact_email":"test@example.com","contact_phone":"","industry":"","source":"Other","status":"New","estimated_value":1500,"services_interested_in":"Website Development","notes":"Manual Test","next_action":"","next_action_date":""},{"lead_id":"","date_added":"2025-10-14T17:57:21.754Z","company_name":"Test Corp","contact_name":"John Test","contact_email":"test@example.com","contact_phone":"","industry":"","source":"Other","status":"Contacted","estimated_value":1500,"services_interested_in":"","notes":"Test update successful","next_action":"","next_action_date":""},{"lead_id":"","date_added":"2025-10-14T18:05:55.957Z","company_name":"System Test Inc","contact_name":"Test Person","contact_email":"operator@promptish.com","contact_phone":"","industry":"","source":"Other","status":"New","estimated_value":0,"services_interested_in":"","notes":"Updated email to correct .io domain for testing","next_action":"","next_action_date":""},{"lead_id":"","date_added":"2025-10-14T18:10:26.067Z","company_name":"System Test Inc","contact_name":"Test Person","contact_email":"operator@promptish.io","contact_phone":"","industry":"","source":"Other","status":"New","estimated_value":0,"services_interested_in":"","notes":"Fresh test lead with correct .io email","next_action":"","next_action_date":""},{"lead_id":6,"date_added":"2025-10-15T03:24:42.922Z","company_name":"BatchTest Solutions","contact_name":"Jane Tester","contact_email":"jane@batchtest.io","contact_phone":"555-0123","industry":"","source":"Other","status":"Contacted","estimated_value":2500,"services_interested_in":"","notes":"","next_action":"","next_action_date":""},{"lead_id":7,"date_added":"2025-10-15T12:36:18.293Z","company_name":"Function Test Corp","contact_name":"Test User","contact_email":"test@functiontest.io","contact_phone":"555-9999","industry":"","source":"Other","status":"Contacted","estimated_value":3000,"services_interested_in":"","notes":"","next_action":"","next_action_date":""}]}
+[2025-10-15T13:16:54.407Z] === API CALL END ===
+[2025-10-15T13:17:06.830Z] === API CALL START ===
+[2025-10-15T13:17:06.830Z] Action: addLead
+[2025-10-15T13:17:06.830Z] Data: {"companyName":"Function Test Corp","contactName":"Test User","contactEmail":"test@functiontest.io","contactPhone":"555-9999","estimatedValue":3000}
+[2025-10-15T13:17:06.831Z] FormData: action=addLead&companyName=Function+Test+Corp&contactName=Test+User&contactEmail=test%40functiontest.io&contactPhone=555-9999&estimatedValue=3000
+[2025-10-15T13:17:06.831Z] API_URL: https://script.google.com/macros/s/AKfycbyfDW3tuiORSSO2Yh5OiD8XJjubjjMeSe37D6bZ2ievCFqMbiLjmnk9SUr0n1JUu7vXgw/exec
+[2025-10-15T13:17:09.223Z] Response status: 200
+[2025-10-15T13:17:09.223Z] Response ok: true
+[2025-10-15T13:17:09.249Z] Response text length: 63
+[2025-10-15T13:17:09.250Z] Response text: {"success":true,"leadId":8,"message":"Lead added successfully"}
+[2025-10-15T13:17:09.250Z] Parsed successfully: {"success":true,"leadId":8,"message":"Lead added successfully"}
+[2025-10-15T13:17:09.250Z] === API CALL END ===
+[2025-10-15T13:17:14.527Z] === API CALL START ===
+[2025-10-15T13:17:14.528Z] Action: updateLead
+[2025-10-15T13:17:14.528Z] Data: {"leadId":8,"status":"Contacted"}
+[2025-10-15T13:17:14.528Z] FormData: action=updateLead&leadId=8&status=Contacted
+[2025-10-15T13:17:14.529Z] API_URL: https://script.google.com/macros/s/AKfycbyfDW3tuiORSSO2Yh5OiD8XJjubjjMeSe37D6bZ2ievCFqMbiLjmnk9SUr0n1JUu7vXgw/exec
+[2025-10-15T13:17:16.764Z] Response status: 200
+[2025-10-15T13:17:16.765Z] Response ok: true
+[2025-10-15T13:17:16.786Z] Response text length: 54
+[2025-10-15T13:17:16.786Z] Response text: {"success":true,"message":"Lead updated successfully"}
+[2025-10-15T13:17:16.786Z] Parsed successfully: {"success":true,"message":"Lead updated successfully"}
+[2025-10-15T13:17:16.787Z] === API CALL END ===
+[2025-10-15T13:17:23.722Z] === API CALL START ===
+[2025-10-15T13:17:23.723Z] Action: logOutreach
+[2025-10-15T13:17:23.723Z] Data: {"channel":"Cold Email","companyName":"Function Test Corp","notes":"Comprehensive function testing"}
+[2025-10-15T13:17:23.723Z] FormData: action=logOutreach&channel=Cold+Email&companyName=Function+Test+Corp&notes=Comprehensive+function+testing
+[2025-10-15T13:17:23.724Z] API_URL: https://script.google.com/macros/s/AKfycbyfDW3tuiORSSO2Yh5OiD8XJjubjjMeSe37D6bZ2ievCFqMbiLjmnk9SUr0n1JUu7vXgw/exec
+[2025-10-15T13:17:27.683Z] Response status: 200
+[2025-10-15T13:17:27.684Z] Response ok: true
+[2025-10-15T13:17:27.689Z] Response text length: 96
+[2025-10-15T13:17:27.689Z] Response text: {"success":true,"message":"Outreach logged successfully","timestamp":"2025-10-15T13:17:27.872Z"}
+[2025-10-15T13:17:27.689Z] Parsed successfully: {"success":true,"message":"Outreach logged successfully","timestamp":"2025-10-15T13:17:27.872Z"}
+[2025-10-15T13:17:27.690Z] === API CALL END ===
+[2025-10-15T13:18:34.274Z] === API CALL START ===
+[2025-10-15T13:18:34.275Z] Action: addTask
+[2025-10-15T13:18:34.276Z] Data: {"taskDescription":"Follow up with Function Test Corp","priority":"High","dueDate":"2025-10-16"}
+[2025-10-15T13:18:34.276Z] FormData: action=addTask&taskDescription=Follow+up+with+Function+Test+Corp&priority=High&dueDate=2025-10-16
+[2025-10-15T13:18:34.277Z] API_URL: https://script.google.com/macros/s/AKfycbyfDW3tuiORSSO2Yh5OiD8XJjubjjMeSe37D6bZ2ievCFqMbiLjmnk9SUr0n1JUu7vXgw/exec
+[2025-10-15T13:18:38.307Z] Response status: 200
+[2025-10-15T13:18:38.308Z] Response ok: true
+[2025-10-15T13:18:38.311Z] Response text length: 64
+[2025-10-15T13:18:38.313Z] Response text: {"success":true,"taskId":56,"message":"Task added successfully"}
+[2025-10-15T13:18:38.313Z] Parsed successfully: {"success":true,"taskId":56,"message":"Task added successfully"}
+[2025-10-15T13:18:38.314Z] === API CALL END ===
+[2025-10-15T13:18:55.568Z] === API CALL START ===
+[2025-10-15T13:18:55.568Z] Action: getTasks
+[2025-10-15T13:18:55.569Z] Data: {}
+[2025-10-15T13:18:55.569Z] FormData: action=getTasks
+[2025-10-15T13:18:55.569Z] API_URL: https://script.google.com/macros/s/AKfycbyfDW3tuiORSSO2Yh5OiD8XJjubjjMeSe37D6bZ2ievCFqMbiLjmnk9SUr0n1JUu7vXgw/exec
+[2025-10-15T13:18:58.510Z] Response status: 200
+[2025-10-15T13:18:58.511Z] Response ok: true
+[2025-10-15T13:18:58.518Z] Response text length: 1250
+[2025-10-15T13:18:58.518Z] Response text: {"tasks":[{"task_id":"","date_created":"2025-10-14T18:01:06.096Z","task_description":"Test the system","priority":"High","due_date":"2025-10-14T07:00:00.000Z","status":"To Do","related_to":"","estimated_hours":"","actual_hours":"","notes":""},{"task_id":"","date_created":"2025-10-14T19:13:07.250Z","task_description":"Test addTask fix","priority":"High","due_date":"2025-10-14T07:00:00.000Z","status":"To Do","related_to":"","estimated_hours":"","actual_hours":"","notes":"Verifying bug fix"},{"task_id":"","date_created":"2025-10-15T02:31:25.230Z","task_description":"Test task from bug fix sprint","priority":"High","due_date":"2025-10-14T07:00:00.000Z","status":"To Do","related_to":"","estimated_hours":"","actual_hours":"","notes":""},{"task_id":"","date_created":"2025-10-15T12:36:40.978Z","task_description":"Follow up with Function Test Corp","priority":"High","due_date":"2025-10-16T07:00:00.000Z","status":"In Progress","related_to":"","estimated_hours":"","actual_hours":"","notes":""},{"task_id":"","date_created":"2025-10-15T13:18:37.041Z","task_description":"Follow up with Function Test Corp","priority":"High","due_date":"2025-10-16T07:00:00.000Z","status":"To Do","related_to":"","estimated_hours":"","actual_hours":"","notes":""}]}
+[2025-10-15T13:18:58.520Z] Parsed successfully: {"tasks":[{"task_id":"","date_created":"2025-10-14T18:01:06.096Z","task_description":"Test the system","priority":"High","due_date":"2025-10-14T07:00:00.000Z","status":"To Do","related_to":"","estimated_hours":"","actual_hours":"","notes":""},{"task_id":"","date_created":"2025-10-14T19:13:07.250Z","task_description":"Test addTask fix","priority":"High","due_date":"2025-10-14T07:00:00.000Z","status":"To Do","related_to":"","estimated_hours":"","actual_hours":"","notes":"Verifying bug fix"},{"task_id":"","date_created":"2025-10-15T02:31:25.230Z","task_description":"Test task from bug fix sprint","priority":"High","due_date":"2025-10-14T07:00:00.000Z","status":"To Do","related_to":"","estimated_hours":"","actual_hours":"","notes":""},{"task_id":"","date_created":"2025-10-15T12:36:40.978Z","task_description":"Follow up with Function Test Corp","priority":"High","due_date":"2025-10-16T07:00:00.000Z","status":"In Progress","related_to":"","estimated_hours":"","actual_hours":"","notes":""},{"task_id":"","date_created":"2025-10-15T13:18:37.041Z","task_description":"Follow up with Function Test Corp","priority":"High","due_date":"2025-10-16T07:00:00.000Z","status":"To Do","related_to":"","estimated_hours":"","actual_hours":"","notes":""}]}
+[2025-10-15T13:18:58.520Z] === API CALL END ===
+[2025-10-15T13:19:19.117Z] === API CALL START ===
+[2025-10-15T13:19:19.119Z] Action: updateTask
+[2025-10-15T13:19:19.119Z] Data: {"taskId":56,"status":"In Progress"}
+[2025-10-15T13:19:19.119Z] FormData: action=updateTask&taskId=56&status=In+Progress
+[2025-10-15T13:19:19.120Z] API_URL: https://script.google.com/macros/s/AKfycbyfDW3tuiORSSO2Yh5OiD8XJjubjjMeSe37D6bZ2ievCFqMbiLjmnk9SUr0n1JUu7vXgw/exec
+[2025-10-15T13:19:21.556Z] Response status: 200
+[2025-10-15T13:19:21.557Z] Response ok: true
+[2025-10-15T13:19:21.575Z] Response text length: 54
+[2025-10-15T13:19:21.576Z] Response text: {"success":true,"message":"Task updated successfully"}
+[2025-10-15T13:19:21.576Z] Parsed successfully: {"success":true,"message":"Task updated successfully"}
+[2025-10-15T13:19:21.577Z] === API CALL END ===
+[2025-10-15T13:19:44.203Z] === API CALL START ===
+[2025-10-15T13:19:44.204Z] Action: getTemplates
+[2025-10-15T13:19:44.205Z] Data: {}
+[2025-10-15T13:19:44.205Z] FormData: action=getTemplates
+[2025-10-15T13:19:44.205Z] API_URL: https://script.google.com/macros/s/AKfycbyfDW3tuiORSSO2Yh5OiD8XJjubjjMeSe37D6bZ2ievCFqMbiLjmnk9SUr0n1JUu7vXgw/exec
+[2025-10-15T13:19:47.148Z] Response status: 200
+[2025-10-15T13:19:47.149Z] Response ok: true
+[2025-10-15T13:19:47.158Z] Response text length: 1437
+[2025-10-15T13:19:47.159Z] Response text: {"templates":[{"template_id":"","template_name":"LinkedIn Connection v1","type":"LinkedIn","use_case":"Initial outreach","template_content":"Hi [Name], I help [industry] businesses optimize their digital operations—websites, automation, and SaaS tools. Would love to connect and learn about [Company].","times_used":0,"responses_generated":0,"response_rate_%":"","last_updated":"2025-10-09T13:03:34.717Z","notes":"Generic version"},{"template_id":"","template_name":"Cold Email - Website Audit","type":"Email","use_case":"Value offer","template_content":"Subject: Quick question about [Company]'s website\n\nHi [Name],\n\nI was looking at [Company]'s website and noticed [specific observation]. I help [industry] businesses optimize their digital presence.\n\nWould you be open to a free 15-minute audit? I'll show you 2-3 quick wins.\n\nBest,\n[Your Name]","times_used":0,"responses_generated":0,"response_rate_%":"","last_updated":"2025-10-09T13:03:34.717Z","notes":"Personalized approach"},{"template_id":"","template_name":"Discovery Call Script","type":"Script","use_case":"First call","template_content":"1. What's your biggest challenge with [websites/automation/software]?\n2. What have you tried so far?\n3. What would success look like?\n4. Walk through solution\n5. Discuss pricing & next steps","times_used":0,"responses_generated":0,"response_rate_%":"","last_updated":"2025-10-09T13:03:34.717Z","notes":"Basic structure"}]}
+[2025-10-15T13:19:47.159Z] Parsed successfully: {"templates":[{"template_id":"","template_name":"LinkedIn Connection v1","type":"LinkedIn","use_case":"Initial outreach","template_content":"Hi [Name], I help [industry] businesses optimize their digital operations—websites, automation, and SaaS tools. Would love to connect and learn about [Company].","times_used":0,"responses_generated":0,"response_rate_%":"","last_updated":"2025-10-09T13:03:34.717Z","notes":"Generic version"},{"template_id":"","template_name":"Cold Email - Website Audit","type":"Email","use_case":"Value offer","template_content":"Subject: Quick question about [Company]'s website\n\nHi [Name],\n\nI was looking at [Company]'s website and noticed [specific observation]. I help [industry] businesses optimize their digital presence.\n\nWould you be open to a free 15-minute audit? I'll show you 2-3 quick wins.\n\nBest,\n[Your Name]","times_used":0,"responses_generated":0,"response_rate_%":"","last_updated":"2025-10-09T13:03:34.717Z","notes":"Personalized approach"},{"template_id":"","template_name":"Discovery Call Script","type":"Script","use_case":"First call","template_content":"1. What's your biggest challenge with [websites/automation/software]?\n2. What have you tried so far?\n3. What would success look like?\n4. Walk through solution\n5. Discuss pricing & next steps","times_used":0,"responses_generated":0,"response_rate_%":"","last_updated":"2025-10-09T13:03:34.717Z","notes":"Basic structure"}]}
+[2025-10-15T13:19:47.160Z] === API CALL END ===
+[2025-10-15T13:20:12.716Z] === API CALL START ===
+[2025-10-15T13:20:12.717Z] Action: sendEmail
+[2025-10-15T13:20:12.718Z] Data: {"body":"Testing email with auto-status update","subject":"Function Test","to":"test@functiontest.io"}
+[2025-10-15T13:20:12.718Z] FormData: action=sendEmail&body=Testing+email+with+auto-status+update&subject=Function+Test&to=test%40functiontest.io
+[2025-10-15T13:20:12.719Z] API_URL: https://script.google.com/macros/s/AKfycbyfDW3tuiORSSO2Yh5OiD8XJjubjjMeSe37D6bZ2ievCFqMbiLjmnk9SUr0n1JUu7vXgw/exec
+[2025-10-15T13:20:16.842Z] Response status: 200
+[2025-10-15T13:20:16.843Z] Response ok: true
+[2025-10-15T13:20:16.868Z] Response text length: 151
+[2025-10-15T13:20:16.869Z] Response text: {"success":true,"message":"Email sent and logged successfully. Lead #7 status updated to Contacted.","leadId":7,"timestamp":"2025-10-15T13:20:17.265Z"}
+[2025-10-15T13:20:16.869Z] Parsed successfully: {"success":true,"message":"Email sent and logged successfully. Lead #7 status updated to Contacted.","leadId":7,"timestamp":"2025-10-15T13:20:17.265Z"}
+[2025-10-15T13:20:16.870Z] === API CALL END ===
+[2025-10-15T13:20:26.863Z] === API CALL START ===
+[2025-10-15T13:20:26.864Z] Action: searchGmail
+[2025-10-15T13:20:26.864Z] Data: {"maxResults":5,"query":"is:unread"}
+[2025-10-15T13:20:26.865Z] FormData: action=searchGmail&maxResults=5&query=is%3Aunread
+[2025-10-15T13:20:26.865Z] API_URL: https://script.google.com/macros/s/AKfycbyfDW3tuiORSSO2Yh5OiD8XJjubjjMeSe37D6bZ2ievCFqMbiLjmnk9SUr0n1JUu7vXgw/exec
+[2025-10-15T13:20:30.053Z] Response status: 200
+[2025-10-15T13:20:30.053Z] Response ok: true
+[2025-10-15T13:20:30.057Z] Response text length: 1888
+[2025-10-15T13:20:30.058Z] Response text: {"success":true,"count":5,"threads":[{"threadId":"199e8074855a0f01","messageCount":2,"subject":"Function Test","from":"Mail Delivery Subsystem <mailer-daemon@googlemail.com>","date":"2025-10-15T13:20:17.000Z","snippet":"\r\n** Address not found **\r\n\r\nYour message wasn't delivered to test@functiontest.io because the domain functiontest.io couldn't be found. Check for typ","unread":true},{"threadId":"199e7e0cc1b4b6b4","messageCount":2,"subject":"Function Test","from":"Mail Delivery Subsystem <mailer-daemon@googlemail.com>","date":"2025-10-15T12:38:14.000Z","snippet":"\r\n** Address not found **\r\n\r\nYour message wasn't delivered to test@functiontest.io because the domain functiontest.io couldn't be found. Check for typ","unread":true},{"threadId":"199e5eafdb4513b8","messageCount":2,"subject":"Second Test","from":"Mail Delivery Subsystem <mailer-daemon@googlemail.com>","date":"2025-10-15T03:30:07.000Z","snippet":"\r\n** Address not found **\r\n\r\nYour message wasn't delivered to jane@batchtest.io because the domain batchtest.io couldn't be found. Check for typos or ","unread":true},{"threadId":"199e5e6db58b85a9","messageCount":2,"subject":"Testing Auto-Status Update","from":"Mail Delivery Subsystem <mailer-daemon@googlemail.com>","date":"2025-10-15T03:25:36.000Z","snippet":"\r\n** Address not found **\r\n\r\nYour message wasn't delivered to jane@batchtest.io because the domain batchtest.io couldn't be found. Check for typos or ","unread":true},{"threadId":"199e44e618ed3798","messageCount":1,"subject":"It’s Our Mission to Help Your Business Thrive","from":"Navy Federal Business Solutions <MyBusinessSolutions@marketing.navyfederal.org>","date":"2025-10-14T19:59:24.000Z","snippet":"Navy Federal Credit Union\r\n \r\n \r\n\r\nhttps://click.marketing.navyfederal.org/?qs=b0da2e39c71fffca45794a32c41ed7533927ba6c24e9cc8f9e60c5aa0c39404237bf5f9","unread":true}]}
+[2025-10-15T13:20:30.058Z] Parsed successfully: {"success":true,"count":5,"threads":[{"threadId":"199e8074855a0f01","messageCount":2,"subject":"Function Test","from":"Mail Delivery Subsystem <mailer-daemon@googlemail.com>","date":"2025-10-15T13:20:17.000Z","snippet":"\r\n** Address not found **\r\n\r\nYour message wasn't delivered to test@functiontest.io because the domain functiontest.io couldn't be found. Check for typ","unread":true},{"threadId":"199e7e0cc1b4b6b4","messageCount":2,"subject":"Function Test","from":"Mail Delivery Subsystem <mailer-daemon@googlemail.com>","date":"2025-10-15T12:38:14.000Z","snippet":"\r\n** Address not found **\r\n\r\nYour message wasn't delivered to test@functiontest.io because the domain functiontest.io couldn't be found. Check for typ","unread":true},{"threadId":"199e5eafdb4513b8","messageCount":2,"subject":"Second Test","from":"Mail Delivery Subsystem <mailer-daemon@googlemail.com>","date":"2025-10-15T03:30:07.000Z","snippet":"\r\n** Address not found **\r\n\r\nYour message wasn't delivered to jane@batchtest.io because the domain batchtest.io couldn't be found. Check for typos or ","unread":true},{"threadId":"199e5e6db58b85a9","messageCount":2,"subject":"Testing Auto-Status Update","from":"Mail Delivery Subsystem <mailer-daemon@googlemail.com>","date":"2025-10-15T03:25:36.000Z","snippet":"\r\n** Address not found **\r\n\r\nYour message wasn't delivered to jane@batchtest.io because the domain batchtest.io couldn't be found. Check for typos or ","unread":true},{"threadId":"199e44e618ed3798","messageCount":1,"subject":"It’s Our Mission to Help Your Business Thrive","from":"Navy Federal Business Solutions <MyBusinessSolutions@marketing.navyfederal.org>","date":"2025-10-14T19:59:24.000Z","snippet":"Navy Federal Credit Union\r\n \r\n \r\n\r\nhttps://click.marketing.navyfederal.org/?qs=b0da2e39c71fffca45794a32c41ed7533927ba6c24e9cc8f9e60c5aa0c39404237bf5f9","unread":true}]}
+[2025-10-15T13:20:30.058Z] === API CALL END ===
+[2025-10-15T13:20:59.577Z] === API CALL START ===
+[2025-10-15T13:20:59.577Z] Action: addRevenue
+[2025-10-15T13:20:59.577Z] Data: {"clientName":"Function Test Corp","contractValue":3000,"serviceType":"Website","status":"Proposed"}
+[2025-10-15T13:20:59.578Z] FormData: action=addRevenue&clientName=Function+Test+Corp&contractValue=3000&serviceType=Website&status=Proposed
+[2025-10-15T13:20:59.578Z] API_URL: https://script.google.com/macros/s/AKfycbyfDW3tuiORSSO2Yh5OiD8XJjubjjMeSe37D6bZ2ievCFqMbiLjmnk9SUr0n1JUu7vXgw/exec
+[2025-10-15T13:21:02.030Z] Response status: 200
+[2025-10-15T13:21:02.031Z] Response ok: true
+[2025-10-15T13:21:02.055Z] Response text length: 61
+[2025-10-15T13:21:02.056Z] Response text: {"success":true,"message":"Revenue entry added successfully"}
+[2025-10-15T13:21:02.056Z] Parsed successfully: {"success":true,"message":"Revenue entry added successfully"}
+[2025-10-15T13:21:02.057Z] === API CALL END ===
+[2025-10-15T13:21:35.162Z] === API CALL START ===
+[2025-10-15T13:21:35.162Z] Action: logMetric
+[2025-10-15T13:21:35.162Z] Data: {"callsBooked":1,"outreachAttempts":10,"responses":3}
+[2025-10-15T13:21:35.163Z] FormData: action=logMetric&callsBooked=1&outreachAttempts=10&responses=3
+[2025-10-15T13:21:35.163Z] API_URL: https://script.google.com/macros/s/AKfycbyfDW3tuiORSSO2Yh5OiD8XJjubjjMeSe37D6bZ2ievCFqMbiLjmnk9SUr0n1JUu7vXgw/exec
+[2025-10-15T13:21:37.639Z] Response status: 200
+[2025-10-15T13:21:37.639Z] Response ok: true
+[2025-10-15T13:21:37.643Z] Response text length: 56
+[2025-10-15T13:21:37.643Z] Response text: {"success":true,"message":"Metrics logged successfully"}
+[2025-10-15T13:21:37.643Z] Parsed successfully: {"success":true,"message":"Metrics logged successfully"}
+[2025-10-15T13:21:37.643Z] === API CALL END ===
+[2025-10-15T13:22:14.157Z] === API CALL START ===
+[2025-10-15T13:22:14.158Z] Action: getMetrics
+[2025-10-15T13:22:14.158Z] Data: {}
+[2025-10-15T13:22:14.159Z] FormData: action=getMetrics
+[2025-10-15T13:22:14.159Z] API_URL: https://script.google.com/macros/s/AKfycbyfDW3tuiORSSO2Yh5OiD8XJjubjjMeSe37D6bZ2ievCFqMbiLjmnk9SUr0n1JUu7vXgw/exec
+[2025-10-15T13:22:17.536Z] Response status: 200
+[2025-10-15T13:22:17.537Z] Response ok: true
+[2025-10-15T13:22:17.558Z] Response text length: 347
+[2025-10-15T13:22:17.559Z] Response text: {"metrics":[{"date":"2025-10-15T07:00:00.000Z","outreach":10,"responses":3,"responseRate":"","callsBooked":1,"proposalsSent":0,"dealsClosed":0,"revenue":0,"cumulativeRevenue":""},{"date":"2025-10-15T13:21:37.809Z","outreach":10,"responses":3,"responseRate":"","callsBooked":1,"proposalsSent":0,"dealsClosed":0,"revenue":0,"cumulativeRevenue":""}]}
+[2025-10-15T13:22:17.559Z] Parsed successfully: {"metrics":[{"date":"2025-10-15T07:00:00.000Z","outreach":10,"responses":3,"responseRate":"","callsBooked":1,"proposalsSent":0,"dealsClosed":0,"revenue":0,"cumulativeRevenue":""},{"date":"2025-10-15T13:21:37.809Z","outreach":10,"responses":3,"responseRate":"","callsBooked":1,"proposalsSent":0,"dealsClosed":0,"revenue":0,"cumulativeRevenue":""}]}
+[2025-10-15T13:22:17.560Z] === API CALL END ===
+[2025-10-15T13:23:01.235Z] === API CALL START ===
+[2025-10-15T13:23:01.235Z] Action: checkNewLeads
+[2025-10-15T13:23:01.236Z] Data: {}
+[2025-10-15T13:23:01.236Z] FormData: action=checkNewLeads
+[2025-10-15T13:23:01.236Z] API_URL: https://script.google.com/macros/s/AKfycbyfDW3tuiORSSO2Yh5OiD8XJjubjjMeSe37D6bZ2ievCFqMbiLjmnk9SUr0n1JUu7vXgw/exec
+[2025-10-15T13:23:03.886Z] Response status: 200
+[2025-10-15T13:23:03.887Z] Response ok: true
+[2025-10-15T13:23:03.914Z] Response text length: 369
+[2025-10-15T13:23:03.915Z] Response text: {"success":true,"count":2,"leads":[{"leadId":4,"dateAdded":"2025-10-14T18:05:55.957Z","companyName":"System Test Inc","contactName":"Test Person","contactEmail":"operator@promptish.com","status":"New"},{"leadId":5,"dateAdded":"2025-10-14T18:10:26.067Z","companyName":"System Test Inc","contactName":"Test Person","contactEmail":"operator@promptish.io","status":"New"}]}
+[2025-10-15T13:23:03.915Z] Parsed successfully: {"success":true,"count":2,"leads":[{"leadId":4,"dateAdded":"2025-10-14T18:05:55.957Z","companyName":"System Test Inc","contactName":"Test Person","contactEmail":"operator@promptish.com","status":"New"},{"leadId":5,"dateAdded":"2025-10-14T18:10:26.067Z","companyName":"System Test Inc","contactName":"Test Person","contactEmail":"operator@promptish.io","status":"New"}]}
+[2025-10-15T13:23:03.915Z] === API CALL END ===
+[2025-10-15T13:23:51.779Z] === API CALL START ===
+[2025-10-15T13:23:51.780Z] Action: getUpcomingMeetings
+[2025-10-15T13:23:51.780Z] Data: {}
+[2025-10-15T13:23:51.780Z] FormData: action=getUpcomingMeetings
+[2025-10-15T13:23:51.780Z] API_URL: https://script.google.com/macros/s/AKfycbyfDW3tuiORSSO2Yh5OiD8XJjubjjMeSe37D6bZ2ievCFqMbiLjmnk9SUr0n1JUu7vXgw/exec
+[2025-10-15T13:23:54.233Z] Response status: 200
+[2025-10-15T13:23:54.234Z] Response ok: true
+[2025-10-15T13:23:54.237Z] Response text length: 40
+[2025-10-15T13:23:54.237Z] Response text: {"success":true,"count":0,"meetings":[]}
+[2025-10-15T13:23:54.238Z] Parsed successfully: {"success":true,"count":0,"meetings":[]}
+[2025-10-15T13:23:54.238Z] === API CALL END ===
+[2025-10-15T13:30:50.537Z] === API CALL START ===
+[2025-10-15T13:30:50.538Z] Action: sendEmail
+[2025-10-15T13:30:50.538Z] Data: {"to":"waldenbergerc@gmail.com","subject":"Congratulations on Your Success! 🎉","body":"Hi there,\n\nI wanted to take a moment to congratulate you on your recent success! It's clear that your hard work and dedication have paid off, and this achievement is well-deserved.\n\nWishing you continued success in all your endeavors!\n\nBest regards"}
+[2025-10-15T13:30:50.538Z] FormData: action=sendEmail&to=waldenbergerc%40gmail.com&subject=Congratulations+on+Your+Success%21+%F0%9F%8E%89&body=Hi+there%2C%0A%0AI+wanted+to+take+a+moment+to+congratulate+you+on+your+recent+success%21+It%27s+clear+that+your+hard+work+and+dedication+have+paid+off%2C+and+this+achievement+is+well-deserved.%0A%0AWishing+you+continued+success+in+all+your+endeavors%21%0A%0ABest+regards
+[2025-10-15T13:30:50.539Z] API_URL: https://script.google.com/macros/s/AKfycbyfDW3tuiORSSO2Yh5OiD8XJjubjjMeSe37D6bZ2ievCFqMbiLjmnk9SUr0n1JUu7vXgw/exec
+[2025-10-15T13:30:54.098Z] Response status: 200
+[2025-10-15T13:30:54.099Z] Response ok: true
+[2025-10-15T13:30:54.130Z] Response text length: 171
+[2025-10-15T13:30:54.131Z] Response text: {"success":true,"message":"Email sent and logged successfully. No matching lead found by email - status not updated.","leadId":null,"timestamp":"2025-10-15T13:30:54.580Z"}
+[2025-10-15T13:30:54.132Z] Parsed successfully: {"success":true,"message":"Email sent and logged successfully. No matching lead found by email - status not updated.","leadId":null,"timestamp":"2025-10-15T13:30:54.580Z"}
+[2025-10-15T13:30:54.133Z] === API CALL END ===
+[2025-10-15T13:30:59.214Z] === API CALL START ===
+[2025-10-15T13:30:59.214Z] Action: sendEmail
+[2025-10-15T13:30:59.215Z] Data: {"body":"Hi there,\n\nI wanted to take a moment to congratulate you on your recent success! It's clear that your hard work and dedication have paid off, and this achievement is well-deserved.\n\nWishing you continued success in all your endeavors!\n\nBest regards","subject":"Congratulations on Your Success! 🎉","to":"idwald1@icloud.com"}
+[2025-10-15T13:30:59.215Z] FormData: action=sendEmail&body=Hi+there%2C%0A%0AI+wanted+to+take+a+moment+to+congratulate+you+on+your+recent+success%21+It%27s+clear+that+your+hard+work+and+dedication+have+paid+off%2C+and+this+achievement+is+well-deserved.%0A%0AWishing+you+continued+success+in+all+your+endeavors%21%0A%0ABest+regards&subject=Congratulations+on+Your+Success%21+%F0%9F%8E%89&to=idwald1%40icloud.com
+[2025-10-15T13:30:59.215Z] API_URL: https://script.google.com/macros/s/AKfycbyfDW3tuiORSSO2Yh5OiD8XJjubjjMeSe37D6bZ2ievCFqMbiLjmnk9SUr0n1JUu7vXgw/exec
+[2025-10-15T13:31:02.095Z] Response status: 200
+[2025-10-15T13:31:02.096Z] Response ok: true
+[2025-10-15T13:31:02.114Z] Response text length: 171
+[2025-10-15T13:31:02.114Z] Response text: {"success":true,"message":"Email sent and logged successfully. No matching lead found by email - status not updated.","leadId":null,"timestamp":"2025-10-15T13:31:02.576Z"}
+[2025-10-15T13:31:02.115Z] Parsed successfully: {"success":true,"message":"Email sent and logged successfully. No matching lead found by email - status not updated.","leadId":null,"timestamp":"2025-10-15T13:31:02.576Z"}
+[2025-10-15T13:31:02.116Z] === API CALL END ===
+[2025-10-15T17:53:39.638Z] === API CALL START ===
+[2025-10-15T17:53:39.640Z] Action: searchGmail
+[2025-10-15T17:53:39.641Z] Data: {"query":"to:(waldenbergerc@gmail.com OR idwald1@icloud.com)","maxResults":10}
+[2025-10-15T17:53:39.643Z] FormData: action=searchGmail&query=to%3A%28waldenbergerc%40gmail.com+OR+idwald1%40icloud.com%29&maxResults=10
+[2025-10-15T17:53:39.643Z] API_URL: https://script.google.com/macros/s/AKfycbyfDW3tuiORSSO2Yh5OiD8XJjubjjMeSe37D6bZ2ievCFqMbiLjmnk9SUr0n1JUu7vXgw/exec
+[2025-10-15T17:53:43.308Z] Response status: 200
+[2025-10-15T17:53:43.308Z] Response ok: true
+[2025-10-15T17:53:43.385Z] Response text length: 734
+[2025-10-15T17:53:43.386Z] Response text: {"success":true,"count":2,"threads":[{"threadId":"199e81125c161ccf","messageCount":1,"subject":"Congratulations on Your Success! ������","from":"operator@promptish.io","date":"2025-10-15T13:31:01.000Z","snippet":"Hi there,\r\n\r\nI wanted to take a moment to congratulate you on your recent success! It's clear that your hard work and dedication have paid off, and th","unread":false},{"threadId":"199e8110284a506a","messageCount":1,"subject":"Congratulations on Your Success! ������","from":"operator@promptish.io","date":"2025-10-15T13:30:53.000Z","snippet":"Hi there,\r\n\r\nI wanted to take a moment to congratulate you on your recent success! It's clear that your hard work and dedication have paid off, and th","unread":false}]}
+[2025-10-15T17:53:43.386Z] Parsed successfully: {"success":true,"count":2,"threads":[{"threadId":"199e81125c161ccf","messageCount":1,"subject":"Congratulations on Your Success! ������","from":"operator@promptish.io","date":"2025-10-15T13:31:01.000Z","snippet":"Hi there,\r\n\r\nI wanted to take a moment to congratulate you on your recent success! It's clear that your hard work and dedication have paid off, and th","unread":false},{"threadId":"199e8110284a506a","messageCount":1,"subject":"Congratulations on Your Success! ������","from":"operator@promptish.io","date":"2025-10-15T13:30:53.000Z","snippet":"Hi there,\r\n\r\nI wanted to take a moment to congratulate you on your recent success! It's clear that your hard work and dedication have paid off, and th","unread":false}]}
+[2025-10-15T17:53:43.387Z] === API CALL END ===
+[2025-10-15T17:53:51.613Z] === API CALL START ===
+[2025-10-15T17:53:51.613Z] Action: searchGmail
+[2025-10-15T17:53:51.613Z] Data: {"maxResults":5,"query":"from:mailer-daemon after:2025-10-15"}
+[2025-10-15T17:53:51.614Z] FormData: action=searchGmail&maxResults=5&query=from%3Amailer-daemon+after%3A2025-10-15
+[2025-10-15T17:53:51.614Z] API_URL: https://script.google.com/macros/s/AKfycbyfDW3tuiORSSO2Yh5OiD8XJjubjjMeSe37D6bZ2ievCFqMbiLjmnk9SUr0n1JUu7vXgw/exec
+[2025-10-15T17:53:55.336Z] Response status: 200
+[2025-10-15T17:53:55.337Z] Response ok: true
+[2025-10-15T17:53:55.342Z] Response text length: 1475
+[2025-10-15T17:53:55.342Z] Response text: {"success":true,"count":4,"threads":[{"threadId":"199e8074855a0f01","messageCount":2,"subject":"Function Test","from":"Mail Delivery Subsystem <mailer-daemon@googlemail.com>","date":"2025-10-15T13:20:17.000Z","snippet":"\r\n** Address not found **\r\n\r\nYour message wasn't delivered to test@functiontest.io because the domain functiontest.io couldn't be found. Check for typ","unread":false},{"threadId":"199e7e0cc1b4b6b4","messageCount":2,"subject":"Function Test","from":"Mail Delivery Subsystem <mailer-daemon@googlemail.com>","date":"2025-10-15T12:38:14.000Z","snippet":"\r\n** Address not found **\r\n\r\nYour message wasn't delivered to test@functiontest.io because the domain functiontest.io couldn't be found. Check for typ","unread":false},{"threadId":"199e5eafdb4513b8","messageCount":2,"subject":"Second Test","from":"Mail Delivery Subsystem <mailer-daemon@googlemail.com>","date":"2025-10-15T03:30:07.000Z","snippet":"\r\n** Address not found **\r\n\r\nYour message wasn't delivered to jane@batchtest.io because the domain batchtest.io couldn't be found. Check for typos or ","unread":true},{"threadId":"199e5e6db58b85a9","messageCount":2,"subject":"Testing Auto-Status Update","from":"Mail Delivery Subsystem <mailer-daemon@googlemail.com>","date":"2025-10-15T03:25:36.000Z","snippet":"\r\n** Address not found **\r\n\r\nYour message wasn't delivered to jane@batchtest.io because the domain batchtest.io couldn't be found. Check for typos or ","unread":true}]}
+[2025-10-15T17:53:55.343Z] Parsed successfully: {"success":true,"count":4,"threads":[{"threadId":"199e8074855a0f01","messageCount":2,"subject":"Function Test","from":"Mail Delivery Subsystem <mailer-daemon@googlemail.com>","date":"2025-10-15T13:20:17.000Z","snippet":"\r\n** Address not found **\r\n\r\nYour message wasn't delivered to test@functiontest.io because the domain functiontest.io couldn't be found. Check for typ","unread":false},{"threadId":"199e7e0cc1b4b6b4","messageCount":2,"subject":"Function Test","from":"Mail Delivery Subsystem <mailer-daemon@googlemail.com>","date":"2025-10-15T12:38:14.000Z","snippet":"\r\n** Address not found **\r\n\r\nYour message wasn't delivered to test@functiontest.io because the domain functiontest.io couldn't be found. Check for typ","unread":false},{"threadId":"199e5eafdb4513b8","messageCount":2,"subject":"Second Test","from":"Mail Delivery Subsystem <mailer-daemon@googlemail.com>","date":"2025-10-15T03:30:07.000Z","snippet":"\r\n** Address not found **\r\n\r\nYour message wasn't delivered to jane@batchtest.io because the domain batchtest.io couldn't be found. Check for typos or ","unread":true},{"threadId":"199e5e6db58b85a9","messageCount":2,"subject":"Testing Auto-Status Update","from":"Mail Delivery Subsystem <mailer-daemon@googlemail.com>","date":"2025-10-15T03:25:36.000Z","snippet":"\r\n** Address not found **\r\n\r\nYour message wasn't delivered to jane@batchtest.io because the domain batchtest.io couldn't be found. Check for typos or ","unread":true}]}
+[2025-10-15T17:53:55.343Z] === API CALL END ===
+[2025-10-16T02:40:01.970Z] === API CALL START ===
+[2025-10-16T02:40:01.971Z] Action: getDashboard
+[2025-10-16T02:40:01.971Z] Data: {}
+[2025-10-16T02:40:01.971Z] FormData: action=getDashboard
+[2025-10-16T02:40:01.971Z] API_URL: https://script.google.com/macros/s/AKfycbyfDW3tuiORSSO2Yh5OiD8XJjubjjMeSe37D6bZ2ievCFqMbiLjmnk9SUr0n1JUu7vXgw/exec
+[2025-10-16T02:40:04.931Z] Response status: 200
+[2025-10-16T02:40:04.932Z] Response ok: true
+[2025-10-16T02:40:04.945Z] Response text length: 232
+[2025-10-16T02:40:04.946Z] Response text: {"revenue":{"goal":5000,"closed":0,"paid":0,"remaining":5000,"progress":0,"daysRemaining":25},"tasks":{"dueToday":0,"overdue":3,"highPriority":5},"pipeline":{"activeLeads":7,"proposalsSent":0},"timestamp":"2025-10-16T02:40:05.454Z"}
+[2025-10-16T02:40:04.946Z] Parsed successfully: {"revenue":{"goal":5000,"closed":0,"paid":0,"remaining":5000,"progress":0,"daysRemaining":25},"tasks":{"dueToday":0,"overdue":3,"highPriority":5},"pipeline":{"activeLeads":7,"proposalsSent":0},"timestamp":"2025-10-16T02:40:05.454Z"}
+[2025-10-16T02:40:04.946Z] === API CALL END ===
+[2025-10-16T02:40:51.542Z] === API CALL START ===
+[2025-10-16T02:40:51.543Z] Action: getPipeline
+[2025-10-16T02:40:51.544Z] Data: {}
+[2025-10-16T02:40:51.545Z] FormData: action=getPipeline
+[2025-10-16T02:40:51.545Z] API_URL: https://script.google.com/macros/s/AKfycbyfDW3tuiORSSO2Yh5OiD8XJjubjjMeSe37D6bZ2ievCFqMbiLjmnk9SUr0n1JUu7vXgw/exec
+[2025-10-16T02:40:54.321Z] Response status: 200
+[2025-10-16T02:40:54.322Z] Response ok: true
+[2025-10-16T02:40:54.335Z] Response text length: 2446
+[2025-10-16T02:40:54.337Z] Response text: {"leads":[{"lead_id":"Bravo","date_added":"2025-10-14T10:15:53.593Z","company_name":"Test Corp","contact_name":"Test Person","contact_email":"test@example.com","contact_phone":"","industry":"","source":"Other","status":"New","estimated_value":1500,"services_interested_in":"Website Development","notes":"Manual Test","next_action":"","next_action_date":""},{"lead_id":"Charlie","date_added":"2025-10-14T17:57:21.754Z","company_name":"Test Corp","contact_name":"John Test","contact_email":"test@example.com","contact_phone":"","industry":"","source":"Other","status":"Contacted","estimated_value":1500,"services_interested_in":"","notes":"Test update successful","next_action":"","next_action_date":""},{"lead_id":"Delta","date_added":"2025-10-14T18:05:55.957Z","company_name":"System Test Inc","contact_name":"Test Person","contact_email":"operator@promptish.com","contact_phone":"","industry":"","source":"Other","status":"New","estimated_value":0,"services_interested_in":"","notes":"Updated email to correct .io domain for testing","next_action":"","next_action_date":""},{"lead_id":"Echo","date_added":"2025-10-14T18:10:26.067Z","company_name":"System Test Inc","contact_name":"Test Person","contact_email":"operator@promptish.io","contact_phone":"","industry":"","source":"Other","status":"New","estimated_value":0,"services_interested_in":"","notes":"Fresh test lead with correct .io email","next_action":"","next_action_date":""},{"lead_id":6,"date_added":"2025-10-15T03:24:42.922Z","company_name":"BatchTest Solutions","contact_name":"Jane Tester","contact_email":"jane@batchtest.io","contact_phone":"555-0123","industry":"","source":"Other","status":"Contacted","estimated_value":2500,"services_interested_in":"","notes":"","next_action":"","next_action_date":""},{"lead_id":7,"date_added":"2025-10-15T12:36:18.293Z","company_name":"Function Test Corp","contact_name":"Test User","contact_email":"test@functiontest.io","contact_phone":"555-9999","industry":"","source":"Other","status":"Contacted","estimated_value":3000,"services_interested_in":"","notes":"","next_action":"","next_action_date":""},{"lead_id":8,"date_added":"2025-10-15T13:17:09.559Z","company_name":"Function Test Corp","contact_name":"Test User","contact_email":"test@functiontest.io","contact_phone":"555-9999","industry":"","source":"Other","status":"Contacted","estimated_value":3000,"services_interested_in":"","notes":"","next_action":"","next_action_date":""}]}
+[2025-10-16T02:40:54.339Z] Parsed successfully: {"leads":[{"lead_id":"Bravo","date_added":"2025-10-14T10:15:53.593Z","company_name":"Test Corp","contact_name":"Test Person","contact_email":"test@example.com","contact_phone":"","industry":"","source":"Other","status":"New","estimated_value":1500,"services_interested_in":"Website Development","notes":"Manual Test","next_action":"","next_action_date":""},{"lead_id":"Charlie","date_added":"2025-10-14T17:57:21.754Z","company_name":"Test Corp","contact_name":"John Test","contact_email":"test@example.com","contact_phone":"","industry":"","source":"Other","status":"Contacted","estimated_value":1500,"services_interested_in":"","notes":"Test update successful","next_action":"","next_action_date":""},{"lead_id":"Delta","date_added":"2025-10-14T18:05:55.957Z","company_name":"System Test Inc","contact_name":"Test Person","contact_email":"operator@promptish.com","contact_phone":"","industry":"","source":"Other","status":"New","estimated_value":0,"services_interested_in":"","notes":"Updated email to correct .io domain for testing","next_action":"","next_action_date":""},{"lead_id":"Echo","date_added":"2025-10-14T18:10:26.067Z","company_name":"System Test Inc","contact_name":"Test Person","contact_email":"operator@promptish.io","contact_phone":"","industry":"","source":"Other","status":"New","estimated_value":0,"services_interested_in":"","notes":"Fresh test lead with correct .io email","next_action":"","next_action_date":""},{"lead_id":6,"date_added":"2025-10-15T03:24:42.922Z","company_name":"BatchTest Solutions","contact_name":"Jane Tester","contact_email":"jane@batchtest.io","contact_phone":"555-0123","industry":"","source":"Other","status":"Contacted","estimated_value":2500,"services_interested_in":"","notes":"","next_action":"","next_action_date":""},{"lead_id":7,"date_added":"2025-10-15T12:36:18.293Z","company_name":"Function Test Corp","contact_name":"Test User","contact_email":"test@functiontest.io","contact_phone":"555-9999","industry":"","source":"Other","status":"Contacted","estimated_value":3000,"services_interested_in":"","notes":"","next_action":"","next_action_date":""},{"lead_id":8,"date_added":"2025-10-15T13:17:09.559Z","company_name":"Function Test Corp","contact_name":"Test User","contact_email":"test@functiontest.io","contact_phone":"555-9999","industry":"","source":"Other","status":"Contacted","estimated_value":3000,"services_interested_in":"","notes":"","next_action":"","next_action_date":""}]}
+[2025-10-16T02:40:54.340Z] === API CALL END ===
+[2025-10-16T02:47:37.646Z] === API CALL START ===
+[2025-10-16T02:47:37.647Z] Action: searchGmail
+[2025-10-16T02:47:37.647Z] Data: {"query":"is:unread","maxResults":10}
+[2025-10-16T02:47:37.647Z] FormData: action=searchGmail&query=is%3Aunread&maxResults=10
+[2025-10-16T02:47:37.647Z] API_URL: https://script.google.com/macros/s/AKfycbyfDW3tuiORSSO2Yh5OiD8XJjubjjMeSe37D6bZ2ievCFqMbiLjmnk9SUr0n1JUu7vXgw/exec
+[2025-10-16T02:47:40.348Z] Response status: 200
+[2025-10-16T02:47:40.349Z] Response ok: true
+[2025-10-16T02:47:40.419Z] Response text length: 3634
+[2025-10-16T02:47:40.419Z] Response text: {"success":true,"count":10,"threads":[{"threadId":"199e81125c161ccf","messageCount":2,"subject":"Congratulations on Your Success! ������","from":"David Waldenberger <idwald1@icloud.com>","date":"2025-10-16T01:04:26.000Z","snippet":"Thank you so very much!!!\r\nSent from my iPhone\r\n\r\n> On Oct 15, 2025, at 9:31 AM, operator@promptish.io wrote:\r\n> \r\n> ﻿Hi there,\r\n> \r\n> I wanted to tak","unread":true},{"threadId":"199e8a50e49fb6fe","messageCount":1,"subject":"Follow the path for new skills 👀","from":"Canva Design School <canvadesignschool@engage.canva.com>","date":"2025-10-15T16:12:35.000Z","snippet":"Discover courses for professionals. #CanvaWorldTour\r\n\r\nCanva  ( https://l.engage.canva.com/ss/c/u001.Note3it1gaozj0PIggVG9tplar3juom3GwdJknmjC22bcRKRk","unread":true},{"threadId":"199e5eafdb4513b8","messageCount":2,"subject":"Second Test","from":"Mail Delivery Subsystem <mailer-daemon@googlemail.com>","date":"2025-10-15T03:30:07.000Z","snippet":"\r\n** Address not found **\r\n\r\nYour message wasn't delivered to jane@batchtest.io because the domain batchtest.io couldn't be found. Check for typos or ","unread":true},{"threadId":"199e5e6db58b85a9","messageCount":2,"subject":"Testing Auto-Status Update","from":"Mail Delivery Subsystem <mailer-daemon@googlemail.com>","date":"2025-10-15T03:25:36.000Z","snippet":"\r\n** Address not found **\r\n\r\nYour message wasn't delivered to jane@batchtest.io because the domain batchtest.io couldn't be found. Check for typos or ","unread":true},{"threadId":"199e44e618ed3798","messageCount":1,"subject":"It’s Our Mission to Help Your Business Thrive","from":"Navy Federal Business Solutions <MyBusinessSolutions@marketing.navyfederal.org>","date":"2025-10-14T19:59:24.000Z","snippet":"Navy Federal Credit Union\r\n \r\n \r\n\r\nhttps://click.marketing.navyfederal.org/?qs=b0da2e39c71fffca45794a32c41ed7533927ba6c24e9cc8f9e60c5aa0c39404237bf5f9","unread":true},{"threadId":"199e2b3aa12bc2df","messageCount":1,"subject":"You're in. Ready to Flow?","from":"Tanay from Wispr <hello@mail.wispr.ai>","date":"2025-10-14T12:30:46.000Z","snippet":"Flow Logo ( https://wisprflow.ai/ )\r\n\r\n****************************\r\nWork at the speed you think.\r\n****************************\r\n\r\nWork at the speed y","unread":true},{"threadId":"199e2b3789ecfd74","messageCount":1,"subject":"Your receipt from Wispr Flow #2223-9172","from":"Wispr Flow <invoice+statements@wispr.ai>","date":"2025-10-14T12:30:36.000Z","snippet":"Wispr Flow  (http://wisprflow.ai)\r\n\r\nWispr Flow\r\n\r\nReceipt from Wispr Flow $15.00 Paid October 14, 2025 (invoice illustration [https://stripe-images.s","unread":true},{"threadId":"199e293f77a95c2c","messageCount":1,"subject":"Auto-logging Test","from":"operator@promptish.io","date":"2025-10-14T11:56:12.000Z","snippet":"Testing if this gets logged automatically","unread":true},{"threadId":"199d92b8f6bb417a","messageCount":1,"subject":"Bingo! You got a new course. 🤩","from":"Canva Design School <canvadesignschool@engage.canva.com>","date":"2025-10-12T16:05:32.000Z","snippet":"Learn new skills for free. #CanvaWorldTour\r\n\r\nCanva  ( https://l.engage.canva.com/ss/c/u001.Note3it1gaozj0PIggVG9tplar3juom3GwdJknmjC20GeAcMWsxpW7N_n4","unread":true},{"threadId":"199d8c36fdf527a2","messageCount":1,"subject":"[GitHub] A first-party GitHub OAuth application has been added to your account","from":"GitHub <noreply@github.com>","date":"2025-10-12T14:11:50.000Z","snippet":"Hey PromptishOperations!\r\n\r\nA first-party GitHub OAuth application (Git Credential Manager) with gist, repo, and workflow scopes was recently authoriz","unread":true}]}
+[2025-10-16T02:47:40.420Z] Parsed successfully: {"success":true,"count":10,"threads":[{"threadId":"199e81125c161ccf","messageCount":2,"subject":"Congratulations on Your Success! ������","from":"David Waldenberger <idwald1@icloud.com>","date":"2025-10-16T01:04:26.000Z","snippet":"Thank you so very much!!!\r\nSent from my iPhone\r\n\r\n> On Oct 15, 2025, at 9:31 AM, operator@promptish.io wrote:\r\n> \r\n> ﻿Hi there,\r\n> \r\n> I wanted to tak","unread":true},{"threadId":"199e8a50e49fb6fe","messageCount":1,"subject":"Follow the path for new skills 👀","from":"Canva Design School <canvadesignschool@engage.canva.com>","date":"2025-10-15T16:12:35.000Z","snippet":"Discover courses for professionals. #CanvaWorldTour\r\n\r\nCanva  ( https://l.engage.canva.com/ss/c/u001.Note3it1gaozj0PIggVG9tplar3juom3GwdJknmjC22bcRKRk","unread":true},{"threadId":"199e5eafdb4513b8","messageCount":2,"subject":"Second Test","from":"Mail Delivery Subsystem <mailer-daemon@googlemail.com>","date":"2025-10-15T03:30:07.000Z","snippet":"\r\n** Address not found **\r\n\r\nYour message wasn't delivered to jane@batchtest.io because the domain batchtest.io couldn't be found. Check for typos or ","unread":true},{"threadId":"199e5e6db58b85a9","messageCount":2,"subject":"Testing Auto-Status Update","from":"Mail Delivery Subsystem <mailer-daemon@googlemail.com>","date":"2025-10-15T03:25:36.000Z","snippet":"\r\n** Address not found **\r\n\r\nYour message wasn't delivered to jane@batchtest.io because the domain batchtest.io couldn't be found. Check for typos or ","unread":true},{"threadId":"199e44e618ed3798","messageCount":1,"subject":"It’s Our Mission to Help Your Business Thrive","from":"Navy Federal Business Solutions <MyBusinessSolutions@marketing.navyfederal.org>","date":"2025-10-14T19:59:24.000Z","snippet":"Navy Federal Credit Union\r\n \r\n \r\n\r\nhttps://click.marketing.navyfederal.org/?qs=b0da2e39c71fffca45794a32c41ed7533927ba6c24e9cc8f9e60c5aa0c39404237bf5f9","unread":true},{"threadId":"199e2b3aa12bc2df","messageCount":1,"subject":"You're in. Ready to Flow?","from":"Tanay from Wispr <hello@mail.wispr.ai>","date":"2025-10-14T12:30:46.000Z","snippet":"Flow Logo ( https://wisprflow.ai/ )\r\n\r\n****************************\r\nWork at the speed you think.\r\n****************************\r\n\r\nWork at the speed y","unread":true},{"threadId":"199e2b3789ecfd74","messageCount":1,"subject":"Your receipt from Wispr Flow #2223-9172","from":"Wispr Flow <invoice+statements@wispr.ai>","date":"2025-10-14T12:30:36.000Z","snippet":"Wispr Flow  (http://wisprflow.ai)\r\n\r\nWispr Flow\r\n\r\nReceipt from Wispr Flow $15.00 Paid October 14, 2025 (invoice illustration [https://stripe-images.s","unread":true},{"threadId":"199e293f77a95c2c","messageCount":1,"subject":"Auto-logging Test","from":"operator@promptish.io","date":"2025-10-14T11:56:12.000Z","snippet":"Testing if this gets logged automatically","unread":true},{"threadId":"199d92b8f6bb417a","messageCount":1,"subject":"Bingo! You got a new course. 🤩","from":"Canva Design School <canvadesignschool@engage.canva.com>","date":"2025-10-12T16:05:32.000Z","snippet":"Learn new skills for free. #CanvaWorldTour\r\n\r\nCanva  ( https://l.engage.canva.com/ss/c/u001.Note3it1gaozj0PIggVG9tplar3juom3GwdJknmjC20GeAcMWsxpW7N_n4","unread":true},{"threadId":"199d8c36fdf527a2","messageCount":1,"subject":"[GitHub] A first-party GitHub OAuth application has been added to your account","from":"GitHub <noreply@github.com>","date":"2025-10-12T14:11:50.000Z","snippet":"Hey PromptishOperations!\r\n\r\nA first-party GitHub OAuth application (Git Credential Manager) with gist, repo, and workflow scopes was recently authoriz","unread":true}]}
+[2025-10-16T02:47:40.420Z] === API CALL END ===
+[2025-10-16T02:48:58.411Z] === API CALL START ===
+[2025-10-16T02:48:58.411Z] Action: sendEmail
+[2025-10-16T02:48:58.411Z] Data: {"to":"idwald1@icloud.com","subject":"Re: Congratulations on Your Success! 🎉","body":"My man!"}
+[2025-10-16T02:48:58.411Z] FormData: action=sendEmail&to=idwald1%40icloud.com&subject=Re%3A+Congratulations+on+Your+Success%21+%F0%9F%8E%89&body=My+man%21
+[2025-10-16T02:48:58.411Z] API_URL: https://script.google.com/macros/s/AKfycbyfDW3tuiORSSO2Yh5OiD8XJjubjjMeSe37D6bZ2ievCFqMbiLjmnk9SUr0n1JUu7vXgw/exec
+[2025-10-16T02:49:02.127Z] Response status: 200
+[2025-10-16T02:49:02.128Z] Response ok: true
+[2025-10-16T02:49:02.148Z] Response text length: 171
+[2025-10-16T02:49:02.149Z] Response text: {"success":true,"message":"Email sent and logged successfully. No matching lead found by email - status not updated.","leadId":null,"timestamp":"2025-10-16T02:49:02.953Z"}
+[2025-10-16T02:49:02.149Z] Parsed successfully: {"success":true,"message":"Email sent and logged successfully. No matching lead found by email - status not updated.","leadId":null,"timestamp":"2025-10-16T02:49:02.953Z"}
+[2025-10-16T02:49:02.149Z] === API CALL END ===

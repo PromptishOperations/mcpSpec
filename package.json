@@ -1,0 +1,27 @@
+{
+  "name": "revenue-engine-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for Revenue Engine - connects Claude to Google Sheets revenue tracking",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "revenue-engine-mcp": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.5.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "revenue",
+    "tracking",
+    "google-sheets"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
