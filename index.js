@@ -30,7 +30,6 @@ const ALLOWED_PATHS = [
   'C:\\Users\\Node1\\revenue-engine-mcp',
   'C:\\Users\\Node1\\Documents\\revenue-engine\\mcp-server',
   'C:\\Users\\Node1\\Documents\\revenue-engine\\apps-script',
-  'C:\\Users\\Node1\\ziggy-mcp',  // TEMP - for Ziggy creation only
 ];
 
 const ALLOWED_COMMANDS = {
