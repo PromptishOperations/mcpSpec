@@ -1,4 +1,4 @@
-# Logs
+# Debug logs
 debug.log
 *.log
 
@@ -7,7 +7,6 @@ debug.log
 
 # Node modules
 node_modules/
-package-lock.json
 
 # Environment files
 .env

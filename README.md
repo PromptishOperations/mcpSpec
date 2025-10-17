@@ -1,137 +1,97 @@
 # Revenue Engine MCP
 
-A Model Context Protocol server that connects Claude AI to Google Sheets for revenue tracking, lead management, task management, Gmail, and Google Calendar integration.
+A Model Context Protocol (MCP) server that connects Claude AI to Google Sheets, Gmail, and Calendar for comprehensive revenue tracking and business management.
 
 ## Features
 
-- **Lead Pipeline Management** - Track leads from source to close
-- **Revenue Tracking** - Monitor closed deals and payments
-- **Task Management** - Organize work with priorities and due dates
-- **Email Integration** - Search, read, and send Gmail messages
-- **Calendar Integration** - View upcoming meetings
-- **Knowledge Matrix** - Structured session documentation with automated time tracking
-- **Bug Tracking** - Systematic bug tracking with UID system
-- **File Operations** - Read, write, and edit local files
-- **Command Execution** - Run git, npm, and clasp commands
+- 📊 **Revenue Dashboard** - Real-time tracking of leads, revenue, and metrics
+- 🔄 **Lead Pipeline Management** - Track leads from contact to close
+- 📧 **Gmail Integration** - Search, read, and send emails
+- 📅 **Calendar Integration** - Manage meetings and schedules
+- ✅ **Task Management** - Track tasks and time
+- 📝 **Knowledge Matrix** - Structured documentation with automated analysis
+- 🐛 **Bug Tracking** - UID-based bug tracking system
+- 📂 **File Operations** - Read, write, and edit local files
 
-## Quick Start
+## Installation
 
-### Installation
+### Prerequisites
+- Node.js >= 18.0.0
+- Google Account with access to Sheets, Gmail, and Calendar
+- Claude Desktop app
 
+### Setup
+
+1. **Clone the repository**
 ```bash
+git clone https://github.com/YOUR_USERNAME/revenue-engine-mcp.git
 cd revenue-engine-mcp
+```
+
+2. **Install dependencies**
+```bash
 npm install
 ```
 
-### Configuration
+3. **Configure Claude Desktop**
 
-Add to your claude_desktop_config.json:
-
+Add to your `claude_desktop_config.json`:
 ```json
 {
   "mcpServers": {
     "revenue-engine": {
       "command": "node",
-      "args": ["path/to/revenue-engine-mcp/index.js"]
+      "args": ["C:\\path\\to\\revenue-engine-mcp\\index.js"]
     }
   }
 }
 ```
 
-### Setup Google Apps Script
+4. **Deploy Google Apps Script**
+- Set up your Google Apps Script web app
+- Update the `API_URL` in `index.js` with your deployment URL
 
-1. Create a Google Apps Script project
-2. Deploy as web app
-3. Update API_URL in index.js with your deployment URL
+5. **Restart Claude Desktop**
 
-### Restart Claude Desktop
+## Tools Available
 
-Close and reopen Claude Desktop to load the MCP server.
+### Revenue & Pipeline
+- `get_dashboard` - Get current revenue metrics
+- `get_pipeline` - View all leads
+- `add_lead` - Add new lead
+- `update_lead` - Update lead status
+- `add_revenue` - Log closed deal
+
+### Email & Calendar
+- `search_gmail` - Search inbox
+- `get_email_content` - Read full email
+- `send_email` - Send email
+- `get_upcoming_meetings` - View calendar
+
+### Knowledge Matrix
+- `setup_matrix_sheet` - Initialize Matrix
+- `write_matrix_entry` - Log work
+- `matrix_daily_summary` - Generate daily summary
+- `matrix_time_analysis` - Analyze time spent
+
+### Task Management
+- `add_task` - Create task
+- `get_tasks` - View all tasks
+- `update_task` - Update task status
+
+### File Operations
+- `read_file` - Read file contents
+- `edit_file` - Surgical file editing
+- `write_file` - Write/update files
+- `run_command` - Execute shell commands
 
 ## Documentation
 
-- [Complete Specification](./SPEC.md) - Full system documentation
-- [Bug Tracking System](./BUG-TRACKING-SYSTEM.md) - Bug tracking guidelines
-- [Matrix Documentation Guide](./CLAUDE-NOTE-TAKING-INSTRUCTIONS.md) - How to document work
-- [Matrix Format Spec](./MATRIX-NOTE-TAKING-INSTRUCTIONS.md) - Entry format standards
-
-## Tools Overview
-
-### Revenue & Pipeline
-- get_dashboard - View revenue dashboard
-- get_pipeline - View all leads
-- add_lead - Add new lead
-- update_lead - Update lead status
-- add_revenue - Record closed deal
-
-### Tasks
-- add_task - Create new task
-- get_tasks - View all tasks
-- update_task - Update task status
-
-### Email
-- search_gmail - Search inbox
-- get_email_content - Read full email
-- send_email - Send email (requires approval)
-
-### Calendar
-- get_upcoming_meetings - View next 7 days
-
-### Knowledge Matrix
-- setup_matrix_sheet - Initialize Matrix
-- write_matrix_entry - Log session work
-- read_matrix_snapshot - Read entries
-- query_matrix - Search Matrix
-- matrix_daily_summary - Generate summary
-- matrix_time_analysis - Analyze time spent
-
-### File System
-- read_file - Read file contents
-- edit_file - Find and replace text
-- write_file - Write entire file
-- run_command - Execute shell commands
-
-## Knowledge Matrix System
-
-The Matrix is a structured documentation system that tracks:
-- Bugs & Fixes (with UIDs like EMAIL-001)
-- Features Added
-- Testing Results
-- Decisions & Direction
-- Documentation Updates
-- Next Session Goals
-
-All entries include timestamps and time tracking for automated analysis.
-
-## Bug Tracking
-
-Uses structured UIDs: [CATEGORY]-[NUMBER]
-
-Categories: EMAIL, DEPLOY, MATRIX, PIPELINE, CALENDAR, API, MCP, AUTH, DATA, PERF
-
-Status: NEW → INVESTIGATING → IN PROGRESS → TESTING → FIXED
-
-## Architecture
-
-```
-Claude AI
-    ↓ (MCP Protocol)
-MCP Server (Node.js)
-    ↓
-Apps Script Web App
-    ↓
-Google Services (Sheets, Gmail, Calendar)
-```
-
-## Requirements
-
-- Node.js >= 18.0.0
-- Google Account with Sheets, Gmail, Calendar access
-- Claude Desktop
+See [Full Specification](docs/SPECIFICATION.md) for complete documentation.
 
 ## Version
 
-v1.7.0
+Current version: 1.7.0
 
 ## License
 
