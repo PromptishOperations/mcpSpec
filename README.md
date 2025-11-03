@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server that connects Claude AI to Google Sheets, Gmail, and Calendar for comprehensive revenue tracking and business management.
 
+<a href="https://glama.ai/mcp/servers/@PromptishOperations/mcpSpec">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@PromptishOperations/mcpSpec/badge" alt="Revenue Engine MCP server" />
+</a>
+
 ## Features
 
 - 📊 **Revenue Dashboard** - Real-time tracking of leads, revenue, and metrics
